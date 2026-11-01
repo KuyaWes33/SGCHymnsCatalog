@@ -28,10 +28,12 @@ for i in first...last {
     try? VNImageRequestHandler(cgImage: img).perform([req])
     var hits: [[String: Any]] = []
     for o in req.results ?? [] {
+        // A number alone, or one printed with its tune: "26 (FIRST TUNE)".
         guard let t = o.topCandidates(1).first?.string.trimmingCharacters(in: .whitespaces),
-              t.range(of: "^\\d{1,3}$", options: .regularExpression) != nil else { continue }
+              let r = t.range(of: "^\\d{1,3}(?=$|\\s*\\()", options: .regularExpression) else { continue }
         let bb = o.boundingBox
-        hits.append(["n": Int(t)!, "x": Double(bb.minX), "y": Double(bb.minY), "h": Double(bb.height)])
+        hits.append(["n": Int(t[r])!, "x": Double(bb.minX), "y": Double(bb.minY), "h": Double(bb.height),
+                     "second": t.uppercased().contains("SECOND")])
     }
     let line = try! JSONSerialization.data(withJSONObject: ["page": i, "hits": hits])
     print(String(data: line, encoding: .utf8)!)

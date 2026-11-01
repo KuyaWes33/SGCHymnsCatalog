@@ -73,9 +73,14 @@ adjustable from 16 to 34 point, and remembered.
 verses through, so it runs about three minutes.
 
 **Show notes.** The music for the hymn, treble and bass staves, drawn from
-its tune. Tap it again for the words. Where the words are not yet set
-between the staves, the verses stay below the music. 506 hymns have music
-so far; the rest follow as they are checked against the book.
+its tune, with the words between the staves as in the hymnal and a heading
+naming who wrote the words and the music. Tap it again for the words alone.
+Every hymn has music; 694 have their words set between the staves, and the
+rest show the verses below the music.
+
+**About the hymn.** Under the title: the tune and meter, the scripture it
+comes from, who wrote the words and the music, and its tempo in beats a
+minute, the same speed the tune plays at.
 
 **Dark mode.** Follows the phone's own setting, for when the lights go down.
 
@@ -115,7 +120,7 @@ certificate is issued. A `.org` reads right for a church.
 ### Limits
 
 GitHub Pages allows a site of up to 1 GB and about 100 GB of traffic a month.
-This app is roughly 45 MB including every tune and all the sheet music, so
+This app is roughly 90 MB including every tune and all the sheet music, so
 neither is close. A phone only downloads the music for hymns it opens.
 
 ---
@@ -282,8 +287,10 @@ The music in `notes/` is made from the tunes by the tools in
 ```
 
 then bump `VERSION` in `sw.js` and add a line to `changes.json`, as for any
-release. Only hymns whose music has been checked are exported, so a
-congregation never meets a score with a wrong bar.
+release. The words are placed by machine, from where the book prints each
+syllable. Most land as printed; where one is a note out, mark the hymn in
+`tools/notation/overrides.json` once it is checked or corrected, as its
+README describes.
 
 ---
 

@@ -1,0 +1,5498 @@
+{
+ "_about": "Read from the scanned book by credits.py: who wrote the words and the music.",
+ "1": {
+  "words": [
+   "William Kethe, 1561"
+  ],
+  "music": [
+   "Louis Bourgeois, 1551"
+  ]
+ },
+ "2": {
+  "words": [
+   "Richard Mant, 1824"
+  ],
+  "music": [
+   "Arr. from Psalmodia Sacra, Gotha, 1715"
+  ]
+ },
+ "3": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "John Hatton, c. 1793"
+  ]
+ },
+ "4": {
+  "words": [
+   "Johann J. Schütz, 1675, cento"
+  ],
+  "music": [
+   "Melchior Vulpius, 1609"
+  ]
+ },
+ "5": {
+  "words": [
+   "Robert Robinson, 1774"
+  ],
+  "music": [
+   "Albert Lowe, 1868"
+  ]
+ },
+ "6": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Arr. from Frederick M. A. Venua, c. 1810"
+  ]
+ },
+ "7": {
+  "words": [
+   "Scottish Psalter, 1650"
+  ],
+  "music": [
+   "Scottish Psalter, 1615"
+  ]
+ },
+ "9": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Albert Lowe, 1868"
+  ]
+ },
+ "10": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "James Walch, 1876"
+  ]
+ },
+ "11": {
+  "words": [
+   "Johann Mentzer, 1704, cento"
+  ],
+  "music": [
+   "Johann B. König, 1738"
+  ]
+ },
+ "12": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Arr. from Franz Josef Haydn, 1798"
+  ]
+ },
+ "13": {
+  "words": [
+   "Sir Robert Grant, 1833"
+  ],
+  "music": [
+   "Arr. from J. Michael Haydn, 1737–1806"
+  ]
+ },
+ "14": {
+  "words": [
+   "James Montgomery, 1824, 1825"
+  ],
+  "music": [
+   "Lowell Mason, 1830"
+  ]
+ },
+ "15": {
+  "words": [
+   "Associate Reformed Presbyterian, Psalter, 1931"
+  ],
+  "music": [
+   "John Hatton, c. 1793"
+  ]
+ },
+ "16": {
+  "words": [
+   "Stanzas 1 2, Anon, c. 1801",
+   "Stanza 3, Edward Osler, 1836"
+  ],
+  "music": [
+   "John H. Willcox, 1849"
+  ]
+ },
+ "17": {
+  "words": [
+   "Richard Baxter, 1672, alt."
+  ],
+  "music": [
+   "John Darwall, 1770"
+  ]
+ },
+ "18": {
+  "words": [
+   "Moravian Collection, 1724"
+  ],
+  "music": [
+   "Arr. from Frederick M. A. Venua, c. 1810"
+  ]
+ },
+ "19": {
+  "words": [
+   "Scottish Panlter, 1650"
+  ],
+  "music": [
+   "Hymns and Sacred Poems, Dublin, 1749"
+  ]
+ },
+ "20": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "Ralph Harrison,1784"
+  ]
+ },
+ "21": {
+  "words": [
+   "William Cowper, 1774"
+  ],
+  "music": [
+   "Lowell Mason, 1832"
+  ]
+ },
+ "22": {
+  "words": [
+   "Isaac Watts, 1707"
+  ],
+  "music": [
+   "Melody arr. from Christopher Tye, 1533,",
+   "in Wm. Daman's Booke of Musicke, 1591"
+  ]
+ },
+ "23": {
+  "words": [
+   "Gregory Nazianzen, 325–390",
+   "Tr. by John Brownlie, 1859–1925"
+  ],
+  "music": [
+   "Robert Jackson, 1876"
+  ]
+ },
+ "24": {
+  "words": [
+   "Edward H. Bickersteth, 1860"
+  ],
+  "music": [
+   "Arr. from Franz Schubert by W. W. Gilchrist, 1895"
+  ]
+ },
+ "25": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "William B. Bradbury, 1843"
+  ]
+ },
+ "26": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "Supplement to the New Version, 1708"
+  ]
+ },
+ "28": {
+  "words": [
+   "Isaac Watts, 1707",
+   "Alt. in Scottish Paraphrases, 1781"
+  ],
+  "music": [
+   "Scottish Psalter, 1615"
+  ]
+ },
+ "29": {
+  "words": [
+   "Psalm 117",
+   "United Presbyterian Book of Psalms, 1871"
+  ],
+  "music": [
+   "John B. Dykes, 1857"
+  ]
+ },
+ "30": {
+  "words": [
+   "John Milton, 1624, alt."
+  ],
+  "music": [
+   "Anon., 1824; arr. John B. Wilkes, 1861"
+  ]
+ },
+ "31": {
+  "words": [
+   "Frederick W. Faber, 1848"
+  ],
+  "music": [
+   "Thomas Turton, 1780–1864"
+  ]
+ },
+ "32": {
+  "words": [
+   "Thomas Olivers, c. 1770"
+  ],
+  "music": [
+   "Arr. from a Jewish melody"
+  ]
+ },
+ "33": {
+  "words": [
+   "The Psalter Hymnal, 1927"
+  ],
+  "music": [
+   "Wittenberg Gesangbuch, 1524"
+  ]
+ },
+ "34": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Henry K. Oliver, 1832"
+  ]
+ },
+ "35": {
+  "words": [
+   "Walter Chalmers Smith, 1824–1908"
+  ],
+  "music": []
+ },
+ "36": {
+  "words": [
+   "St. 1, The Psalter, 1912",
+   "St. 2 4, United Presbyterian Book of Psalms, 1871, alt."
+  ],
+  "music": [
+   "Adapted from Wade's Cantus Diversi, 1751"
+  ]
+ },
+ "37": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Samuel A. Ward, 1882"
+  ]
+ },
+ "38": {
+  "words": [
+   "The Book of Psalms, Church of Scotland, 1886"
+  ],
+  "music": []
+ },
+ "39": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": []
+ },
+ "40": {
+  "words": [],
+  "music": [
+   "James McGranahan, 1840–1907"
+  ]
+ },
+ "41": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Schumann's Gesangbuch, 1539"
+  ]
+ },
+ "42": {
+  "words": [
+   "Richard Mant, 1837"
+  ],
+  "music": [
+   "Thomas John Williams, 1890"
+  ]
+ },
+ "43": {
+  "words": [
+   "George Rawson, 1807–1889"
+  ],
+  "music": [
+   "John Roberts, 1822–1877"
+  ]
+ },
+ "44": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Arr. by Edward Miller, 1790"
+  ]
+ },
+ "46": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Carl G. Reissiger, 1798–1859"
+  ]
+ },
+ "47": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "H. Vander Werp, 1911, alt."
+  ]
+ },
+ "49": {
+  "words": [
+   "Josiah Conder, 1789–1855"
+  ],
+  "music": [
+   "Har. by Samuel S. Wesley, 1810–1876"
+  ]
+ },
+ "50": {
+  "words": [
+   "Joachim Neander, 1680",
+   "Tr. by Catherine Winkworth, 1863"
+  ],
+  "music": [
+   "Stralsund Gesangbuch, 1665",
+   "Arr. in Praxis Pietatis Melica, 1668"
+  ]
+ },
+ "51": {
+  "words": [
+   "Joseph Addison, 1712"
+  ],
+  "music": [
+   "Alexander R. Reinagle, 1836"
+  ]
+ },
+ "52": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "Arr. from Ludwig van Beethoven, 1770–1827"
+  ]
+ },
+ "53": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Arr. from a Gregorian chant by Lowell Mason, 1839"
+  ]
+ },
+ "54": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "John Hatton, c. 1793"
+  ]
+ },
+ "55": {
+  "words": [
+   "The Panlter, 1912"
+  ],
+  "music": [
+   "William B. Bradbury, 1816–1868"
+  ]
+ },
+ "56": {
+  "words": [
+   "Ambrose of Milan, 340–397",
+   "Tr. compiled by Louis F. Benson, 1910"
+  ],
+  "music": [
+   "Musikalisches Handbuch, Hamburg, 1690"
+  ]
+ },
+ "57": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "William Croft, 1678–1727"
+  ]
+ },
+ "58": {
+  "words": [
+   "Josiah Conder, 1824"
+  ],
+  "music": [
+   "James W. Elliott, 1874"
+  ]
+ },
+ "59": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "John Ambrose Lloyd, 1815–1874"
+  ]
+ },
+ "60": {
+  "words": [
+   "John Keble, 1839"
+  ],
+  "music": [
+   "Henry Smart, 1867"
+  ]
+ },
+ "61": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Psalmodia Evangelica, 1789"
+  ]
+ },
+ "62": {
+  "words": [
+   "Isaac Watts, 1705, 1719"
+  ],
+  "music": [
+   "Arr. from Frederick M. A. Venua, c. 1810"
+  ]
+ },
+ "63": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Sir John Goss, 1869"
+  ]
+ },
+ "64": {
+  "words": [
+   "Tate and Brady's New Version, 1696, 1698"
+  ],
+  "music": [
+   "German melody arr. by Samuel Dyer, 1828"
+  ]
+ },
+ "65": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Lowell Mason, 1830"
+  ]
+ },
+ "66": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Arthur Cottman, 1872"
+  ]
+ },
+ "67": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "Heinrich C. Zeuner, 1832"
+  ]
+ },
+ "68": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": []
+ },
+ "69": {
+  "words": [
+   "Francis Scott Ley, 1817"
+  ],
+  "music": [
+   "Arr. from a Gregorian chant by Lowell Mason, 1839"
+  ]
+ },
+ "70": {
+  "words": [
+   "Henry F. Lyte, 1834"
+  ],
+  "music": [
+   "Sir John Goss, 1869"
+  ]
+ },
+ "71": {
+  "words": [
+   "Samuel Davies, 1723–1761"
+  ],
+  "music": [
+   "Henry J. E. Holmes, 1875"
+  ]
+ },
+ "72": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "From the Geneva Psalter, 1543"
+  ]
+ },
+ "73": {
+  "words": [
+   "Horatius Bonar, 1861"
+  ],
+  "music": [
+   "Thomas B. Southgate, 1855"
+  ]
+ },
+ "74": {
+  "words": [
+   "Reformed Presbyterian Book of Psalms, 1940"
+  ],
+  "music": [
+   "Lowell Mason, 1830"
+  ]
+ },
+ "75": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Griffith Hugh Jones, 1849–1919"
+  ]
+ },
+ "76": {
+  "words": [
+   "Music used by permission of H. Felton and G. O. Morris.",
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Dimitri Bortniansky, 1752–1825"
+  ]
+ },
+ "77": {
+  "words": [],
+  "music": [
+   "William H. Havergal, 1846"
+  ]
+ },
+ "78": {
+  "words": [
+   "United Presbyterian Bible Songs Hymnal, 1927"
+  ],
+  "music": [
+   "Ira D. Sankey, 1840–1908"
+  ]
+ },
+ "79": {
+  "words": [
+   "John Newton, 1779",
+   "The New Christian Hymnal, 1929"
+  ],
+  "music": []
+ },
+ "80": {
+  "words": [
+   "K\" in Rippon's Selection, 1787"
+  ],
+  "music": []
+ },
+ "81": {
+  "words": [
+   "Martin Luther, 1529",
+   "Tr. by Frederick H. Hedge, 1853"
+  ],
+  "music": [
+   "Martin Luther, 1529"
+  ]
+ },
+ "82": {
+  "words": [
+   "John, duke of Argyll, 1877 (text of 1909)"
+  ],
+  "music": [
+   "Albert L. Peace, 1885"
+  ]
+ },
+ "83": {
+  "words": [],
+  "music": [
+   "The Collection, Adrianus Valerius, 1625"
+  ]
+ },
+ "84": {
+  "words": [
+   "Reformed Presbyterian Book of Psalms, 1940"
+  ],
+  "music": [
+   "William B. Bradbury, 1816–1868"
+  ]
+ },
+ "85": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Charles H. Gabriel, 1856–1932"
+  ]
+ },
+ "86": {
+  "words": [
+   "Martin Rinkart, c. 1636",
+   "Tr. by Catherine Winkworth, 18.58"
+  ],
+  "music": [
+   "Johann Crüger, 1647"
+  ]
+ },
+ "87": {
+  "words": [
+   "Reginald Heber, 1783–1826"
+  ],
+  "music": [
+   "John B. Dykes, 1861"
+  ]
+ },
+ "88": {
+  "words": [
+   "Edward Cooper, 1805"
+  ],
+  "music": [
+   "Breslau, 1657"
+  ]
+ },
+ "89": {
+  "words": [
+   "Anon., c. 1757"
+  ],
+  "music": [
+   "Felice de Giardini, 1769"
+  ]
+ },
+ "90": {
+  "words": [
+   "Tr. in Tate and Brady's Supplement, o. 1700"
+  ],
+  "music": [
+   "Scottish Psalter, 1615"
+  ]
+ },
+ "91": {
+  "words": [
+   "Martin Luther, 1541",
+   "Tr. by Catherine Winkworth, 1863"
+  ],
+  "music": [
+   "Geistliche Lieder, Wittenberg, 1543"
+  ]
+ },
+ "92": {
+  "words": [
+   "Tr. from German version of"
+  ],
+  "music": [
+   "Leipzig, 1539",
+   "Arr. by Felix Mendelssohn Bartholdy, 1809–1847"
+  ]
+ },
+ "93": {
+  "words": [
+   "Ray Palmer, 1858"
+  ],
+  "music": [
+   "Arr. from Robert Schumann, 1839"
+  ]
+ },
+ "94": {
+  "words": [
+   "Samuel Rodigast, 1675",
+   "Tr. by Catherine Winkworth, 1829–1878"
+  ],
+  "music": [
+   "Severus Gastorius, 1681"
+  ]
+ },
+ "95": {
+  "words": [
+   "Augustus M. Toplady, 1774"
+  ],
+  "music": [
+   "William Croft, 1678–1727"
+  ]
+ },
+ "96": {
+  "words": [
+   "Josiah Conder, 1836"
+  ],
+  "music": [
+   "J. Baptiste Calkin, 1887"
+  ]
+ },
+ "97": {
+  "words": [
+   "Scottish Psalter, 1650, lt."
+  ],
+  "music": [
+   "Maurice Greene, 1696–1755"
+  ]
+ },
+ "98": {
+  "words": [
+   "Philip Doddridge, 1702–1751",
+   "Alt. in Scottish Paraphrases, 1751; (st.1 3)"
+  ],
+  "music": [
+   "Adapted from Thomas Clark, 1775–1859"
+  ]
+ },
+ "99": {
+  "words": [
+   "Augustus M. Toplady, 1740–1778"
+  ],
+  "music": [
+   "Joseph Parry, 1841–1903"
+  ]
+ },
+ "100": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Pensum Sacrum, 1648",
+   "Arr. by Johann Sebastian Bach, 1685–1750"
+  ]
+ },
+ "101": {
+  "words": [
+   "From",
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "H. Percy Smith, 1874"
+  ]
+ },
+ "102": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "Isaac Smith, c. 1770"
+  ]
+ },
+ "103": {
+  "words": [
+   "Joseph Addison, 1712"
+  ],
+  "music": [
+   "Arr. from Franz Josef Haydn, 1798"
+  ]
+ },
+ "104": {
+  "words": [
+   "Thomas R. Birks, 1874"
+  ],
+  "music": [
+   "Johann Sebastian Bach, 1685–1750"
+  ]
+ },
+ "105": {
+  "words": [
+   "United Presbyterian Bible Songs Hymnal, 1927"
+  ],
+  "music": [
+   "William J. Kirkpatrick, 1838–1921"
+  ]
+ },
+ "106": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "Thomas Hastings, 1837"
+  ]
+ },
+ "107": {
+  "words": [
+   "The Pralter, 1912"
+  ],
+  "music": [
+   "Walter Bond Gilbert, 1829–1910"
+  ]
+ },
+ "108": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Leonard Cooper Blanton, 1951, alt"
+  ]
+ },
+ "109": {
+  "words": [
+   "Maltbie D. Babcock, 1901"
+  ],
+  "music": [
+   "Franklin L. Sheppard, 1915",
+   "Arr. by Edward Shippen Barnes, 1926"
+  ]
+ },
+ "110": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Henry J. Gauntlett, 1861"
+  ]
+ },
+ "111": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "George J. Webb, 1837"
+  ]
+ },
+ "112": {
+  "words": [
+   "Anna L. Barbauld, Wesley, 1740"
+  ],
+  "music": [
+   "Alt. from Johann R. Ahle, 1664"
+  ]
+ },
+ "113": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": []
+ },
+ "114": {
+  "words": [
+   "Henry F. Lyte, 1834"
+  ],
+  "music": [
+   "Lowell Mason, 1840"
+  ]
+ },
+ "115": {
+  "words": [
+   "Christina G. Rossetti, before 1893"
+  ],
+  "music": [
+   "William Jeater, 1907"
+  ]
+ },
+ "116": {
+  "words": [
+   "George W. Doane, 1824"
+  ],
+  "music": [
+   "Arr. by Ralph Harrison, 1784,",
+   "from Thomas A. Arne, 1762"
+  ]
+ },
+ "117": {
+  "words": [
+   "Ascribed to Clement of Alexandria, c. 200",
+   "Tr. by Henry M. Dexter, 1846"
+  ],
+  "music": [
+   "Johann G. Braun, 1675"
+  ]
+ },
+ "118": {
+  "words": [
+   "Frances R. Havergal, 1870"
+  ],
+  "music": [
+   "Ascribed to William Lloyd, 1840"
+  ]
+ },
+ "119": {
+  "words": [
+   "Paul Gerhardt, 1653, cento",
+   "Tr. composite"
+  ],
+  "music": [
+   "Melchior Teschner, c. 1615"
+  ]
+ },
+ "120": {
+  "words": [
+   "Tr. by John Chandler, 1837"
+  ],
+  "music": [
+   "Arr. from George Frederick Handel, 1741"
+  ]
+ },
+ "121": {
+  "words": [
+   "Tr. by Benjamin Webb, 1854 (Text of 1871)"
+  ],
+  "music": [
+   "Samuel Webbe, 1782"
+  ]
+ },
+ "122": {
+  "words": [
+   "Aurelius Clemens Prudentius, 348–413",
+   "Tr. by John Mason Neale, 1818–1866"
+  ],
+  "music": [
+   "Sir John Goss, 1869"
+  ]
+ },
+ "123": {
+  "words": [
+   "John Morison, 1781, alt."
+  ],
+  "music": [
+   "Nikolaus Herman, 1554"
+  ]
+ },
+ "124": {
+  "words": [
+   "Caroline M. Noel, 1870"
+  ],
+  "music": [
+   "Howard A. Crosbie, 1875"
+  ]
+ },
+ "125": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "George William Martin, 1862",
+   "Har. by Sir Arthur S. Sullivan, 1874"
+  ]
+ },
+ "126": {
+  "words": [
+   "Samuel Medley, 1789"
+  ],
+  "music": [
+   "Arr. from Mozart by Lowell Mason, 1836"
+  ]
+ },
+ "127": {
+  "words": [
+   "John Newton, 1774"
+  ],
+  "music": [
+   "Darmstadt Gesangbuch, 1698"
+  ]
+ },
+ "128": {
+  "words": [
+   "John Bakewell, 1757",
+   "Enlarged by Martin Madan, 1760",
+   "Alt. by Augustus M. Toplady, 1776"
+  ],
+  "music": [
+   "Sir Joseph Barnby, 1861"
+  ]
+ },
+ "129": {
+  "words": [
+   "Münster Gesangbuch, 1677; tr. 1850, 1873"
+  ],
+  "music": [
+   "in Schlesischen Volkslieder, Leipzig, 1842"
+  ]
+ },
+ "130": {
+  "words": [
+   "William Goode, 1811"
+  ],
+  "music": [
+   "Wilfred G. Clelland, 1937"
+  ]
+ },
+ "131": {
+  "words": [
+   "Anon., German, c. 1800",
+   "Tr. by Edward Caswall, 1853, 1858"
+  ],
+  "music": [
+   "Sir Joseph Barnby, 1868"
+  ]
+ },
+ "132": {
+  "words": [
+   "Joachim Neander, 1680",
+   "Tr. by William J. Schaefer, 1938"
+  ],
+  "music": [
+   "Joachim Neander, 1680"
+  ]
+ },
+ "133": {
+  "words": [
+   "Charles Wesley, 1739"
+  ],
+  "music": [
+   "Arr. from Carl G. Gläser by Lowell Mason, 1839"
+  ]
+ },
+ "134": {
+  "words": [
+   "Gregory the Great, c. 540–604",
+   "Tr. by Ray Palmer, 1858"
+  ],
+  "music": [
+   "Arr. from Ignaz J. Pleyel, 1815"
+  ]
+ },
+ "135": {
+  "words": [
+   "Strasbourg Psalter, 1545"
+  ],
+  "music": [
+   "Geneva Psalter, 1551"
+  ]
+ },
+ "136": {
+  "words": [
+   "Charles Wesley, 1744"
+  ],
+  "music": [
+   "J. Michael Haydn, 1737–1806"
+  ]
+ },
+ "137": {
+  "words": [
+   "Elizabeth C. Clephane, 1868"
+  ],
+  "music": [
+   "Ira D. Sankey, 1874"
+  ]
+ },
+ "138": {
+  "words": [
+   "Samuel Medley, 1782"
+  ],
+  "music": []
+ },
+ "140": {
+  "words": [
+   "Charlotte Elliott, 1848"
+  ],
+  "music": [
+   "Sir Arthur S. Sullivan, 1874"
+  ]
+ },
+ "141": {
+  "words": [
+   "Sir Henry W. Baker, 1868"
+  ],
+  "music": [
+   "John B. Dykes, 1868"
+  ]
+ },
+ "142": {
+  "words": [
+   "John Newton, 1779"
+  ],
+  "music": [
+   "Heinrich Albert, 1643"
+  ]
+ },
+ "143": {
+  "words": [
+   "Samuel Stennett, 1787"
+  ],
+  "music": [
+   "Thomas Hastings, 1837"
+  ]
+ },
+ "144": {
+  "words": [
+   "William Hunter, 1859"
+  ],
+  "music": [
+   "John Hart Stockton, 1813–1877"
+  ]
+ },
+ "145": {
+  "words": [
+   "Charles Wesley, 1744"
+  ],
+  "music": [
+   "Prichard, 1855"
+  ]
+ },
+ "146": {
+  "words": [
+   "Georg Weissel, 1642",
+   "Tr. by Catherine Winkworth, 1855, alt."
+  ],
+  "music": [
+   "Johann A. Freylinghausen, 1704"
+  ]
+ },
+ "147": {
+  "words": [
+   "Latin antiphons, 12th century. Latin hymn, 1710",
+   "Tr. by John Mason Neale, 1851"
+  ],
+  "music": [
+   "Ancient plain song, 13th century",
+   "Adapted by Thomas Helmore, 1856"
+  ]
+ },
+ "148": {
+  "words": [
+   "Johannes Olearius, 1671",
+   "Tr. by Catherine Winkworth, 1868"
+  ],
+  "music": [
+   "Louis Bourgeois, 1551",
+   "Harmony adapted from Dutch Koraalboek"
+  ]
+ },
+ "149": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "Lowell Mason, 1836",
+   "based on George Frederick Handel, 1742"
+  ]
+ },
+ "150": {
+  "words": [
+   "Paul Gerhardt, 1653",
+   "Tr. by Catherine Winkworth, 1858, alt."
+  ],
+  "music": [
+   "Johann G. Ebeling, 1666"
+  ]
+ },
+ "151": {
+  "words": [
+   "Tr. by Frederick Oakeley, 1841"
+  ],
+  "music": []
+ },
+ "152": {
+  "words": [
+   "Phillips Brooks, 1868"
+  ],
+  "music": [
+   "Lewis H. Redner, 1868"
+  ]
+ },
+ "153": {
+  "words": [
+   "German author unknown, c. 1500",
+   "at. 5, John C. Mattes, 1914",
+   "Tr."
+  ],
+  "music": [
+   "Traditional German melody, har. by",
+   "Michael Praetorius, 1609, alt."
+  ]
+ },
+ "154": {
+  "words": [
+   "William C. Dix, 1861"
+  ],
+  "music": [
+   "Arr. from Conrad Kocher, 1838"
+  ]
+ },
+ "155": {
+  "words": [
+   "Martin Luther, 1524",
+   "Tr. in Sabbath Hymn Book, 1858"
+  ],
+  "music": [
+   "Arr. from Robert Schümann, 1839"
+  ]
+ },
+ "156": {
+  "words": [
+   "Nahum Tate, 1700"
+  ],
+  "music": [
+   "George Frederick Handel, 1728"
+  ]
+ },
+ "157": {
+  "words": [
+   "Edmund H. Sears, 1850"
+  ],
+  "music": [
+   "Richard S. Willis, 1850"
+  ]
+ },
+ "158": {
+  "words": [
+   "Edward Caswall, 1851"
+  ],
+  "music": [
+   "Sir John Goss, 1870"
+  ]
+ },
+ "161": {
+  "words": [
+   "Joseph Mohr, 1818",
+   "Tr. unknown"
+  ],
+  "music": [
+   "Franz Gruber, 1818"
+  ]
+ },
+ "162": {
+  "words": [
+   "Philip Doddridge, 1735"
+  ],
+  "music": [
+   "Frederick G. Baker, 1876"
+  ]
+ },
+ "163": {
+  "words": [
+   "John Morison, 1781, alt."
+  ],
+  "music": [
+   "Lowell Mason, 1837"
+  ]
+ },
+ "164": {
+  "words": [
+   "James Montgomery, 1816"
+  ],
+  "music": [
+   "Henry Smart, 1867"
+  ]
+ },
+ "165": {
+  "words": [
+   "Ambrose of Milan, 340–397",
+   "Tr. by Martin Luther, 1524",
+   "Tr. by William M. Reynolds, 1860, alt."
+  ],
+  "music": [
+   "Adapted from Geistliches Gesangbüchlein,",
+   "Wittenberg, 1524"
+  ]
+ },
+ "166": {
+  "words": [
+   "Martin Luther, 1535",
+   "Tr. by Catherine Winkworth, 1855, alt."
+  ],
+  "music": [
+   "Leipzig, 1539"
+  ]
+ },
+ "167": {
+  "words": [
+   "Reginald Heber, 1811"
+  ],
+  "music": [
+   "James P. Harding, 1892"
+  ]
+ },
+ "168": {
+  "words": [
+   "Charles Wesley, 1739, alt."
+  ],
+  "music": [
+   "Arr. from Mendelssohn",
+   "by William H. Cummings, 1856"
+  ]
+ },
+ "169": {
+  "words": [
+   "William Walsham How, 1823–1897"
+  ],
+  "music": [
+   "John Ambrose Lloyd, the elder, 1815–1874"
+  ]
+ },
+ "170": {
+  "words": [
+   "Emily E. S. Elliott, 1864, alt."
+  ],
+  "music": [
+   "T. Richard Matthews, 1876"
+  ]
+ },
+ "171": {
+  "words": [
+   "Isaac Watts, 1709"
+  ],
+  "music": [
+   "Henry K. Oliver, 1832"
+  ]
+ },
+ "172": {
+  "words": [
+   "Henry H. Milman, 1827"
+  ],
+  "music": [
+   "John B. Dykes, 1862"
+  ]
+ },
+ "173": {
+  "words": [
+   "Theodulph of Orleans, c. 820",
+   "Tr. by John Mason Neale, 1854"
+  ],
+  "music": [
+   "Melchior Teschner, c. 1615"
+  ]
+ },
+ "174": {
+  "words": [
+   "Venantius H.C. Fortunatus, c. 530–609",
+   "Tr. by Augustus Nelson"
+  ],
+  "music": [
+   "Swedish Koralbok, 1697"
+  ]
+ },
+ "175": {
+  "words": [
+   "Philip P. Bliss, 1838–1876"
+  ],
+  "music": [
+   "Philip P. Bliss, 1838–1876"
+  ]
+ },
+ "176": {
+  "words": [
+   "Isaac Watts, 1709"
+  ],
+  "music": [
+   "Arr. from a Gregorian chant by Lowell Mason, 1824"
+  ]
+ },
+ "177": {
+  "words": [
+   "Elizabeth C. Clephane, 1872"
+  ],
+  "music": [
+   "Frederick C. Maker, 1881"
+  ]
+ },
+ "178": {
+  "words": [
+   "Ascribed to Bernard of Clairvaux, 1091–1153",
+   "Tr. by Paul Gerhardt, 1656",
+   "Tr. by James Waddell Alexander, 1830"
+  ],
+  "music": [
+   "Hans Leo Hassler, 1601",
+   "har. by Johann Sebastian Bach, 1729"
+  ]
+ },
+ "179": {
+  "words": [
+   "Johann Heermann, 1630",
+   "Tr. Yattendon Hymnal, 1899"
+  ],
+  "music": [
+   "har. by Healey Willan, 1880"
+  ]
+ },
+ "181": {
+  "words": [
+   "Tr. by Catherine Winkworth, 1863, alt."
+  ],
+  "music": [
+   "Johann Crüger, 1640"
+  ]
+ },
+ "182": {
+  "words": [
+   "William B. Tappan, 1822"
+  ],
+  "music": [
+   "William B. Bradbury, 1853"
+  ]
+ },
+ "183": {
+  "words": [
+   "John Ellerton, 1875"
+  ],
+  "music": []
+ },
+ "184": {
+  "words": [
+   "Cecil Frances Alexander, 1848"
+  ],
+  "music": [
+   "John H. Gower, 1890"
+  ]
+ },
+ "185": {
+  "words": [
+   "Horatius Bonar, 1808–1889"
+  ],
+  "music": [
+   "John B. Dykes"
+  ]
+ },
+ "186": {
+  "words": [
+   "Isaac Watts, 1707, text of 1709"
+  ],
+  "music": [
+   "Arr. from a Gregorian chant by Lowell Mason, 1824"
+  ]
+ },
+ "187": {
+  "words": [
+   "Jonathan Evang, 1784; alt."
+  ],
+  "music": [
+   "William Owen, 1814–1893"
+  ]
+ },
+ "188": {
+  "words": [
+   "Williaa Cowper, 1771"
+  ],
+  "music": [
+   "Lowell Mason, 1830"
+  ]
+ },
+ "189": {
+  "words": [
+   "Walter Shirley, 1770",
+   "Based on James Allen, 1757"
+  ],
+  "music": [
+   "Sir John Stainer, 1887"
+  ]
+ },
+ "190": {
+  "words": [
+   "Tr. by Edward Caswall, 1857"
+  ],
+  "music": [
+   "Friedrich Filitz, 1841"
+  ]
+ },
+ "191": {
+  "words": [
+   "William C. Dix, 1864"
+  ],
+  "music": [
+   "William Horsley, 1844"
+  ]
+ },
+ "192": {
+  "words": [
+   "Thomas Kelly, 1804"
+  ],
+  "music": [
+   "Geistliche Volkslieder, Paderborn, 1850"
+  ]
+ },
+ "193": {
+  "words": [
+   "Arthur T. Russell, 1851"
+  ],
+  "music": [
+   "Ascribed to William Lloyd, 1840"
+  ]
+ },
+ "195": {
+  "words": [
+   "Isaac Watts, 1707"
+  ],
+  "music": [
+   "Hugh Wilson, o. 1800",
+   "Har. by Robert A. Smith, 1825"
+  ]
+ },
+ "196": {
+  "words": [
+   "Michal Grodzki, o.1550",
+   "Tr. by John Bajus; 1939"
+  ],
+  "music": [
+   "Polish melody, c. 1500"
+  ]
+ },
+ "197": {
+  "words": [
+   "Tr. by John Mason Neale, 1862"
+  ],
+  "music": [
+   "Henry Smart, 1836"
+  ]
+ },
+ "198": {
+  "words": [
+   "Compleat Psalmodist, 1740;",
+   "St. 4, Charles Wesley, 1740; alt."
+  ],
+  "music": [
+   "From Lyra Davidica, 1708; alt."
+  ]
+ },
+ "199": {
+  "words": [
+   "Venantius H. C. Fortunatus, c. 530–609",
+   "Arr. and tr. by John Ellerton, 1868"
+  ],
+  "music": [
+   "Arr. from Franz Josef Haydn, 1774,",
+   "by John B. Dykes, 1868"
+  ]
+ },
+ "200": {
+  "words": [
+   "Tr. by John Mason Neale, 1853"
+  ],
+  "music": [
+   "Sir Arthur S. Sullivan, 1872"
+  ]
+ },
+ "201": {
+  "words": [
+   "Tr. by Francis Pott, 1861"
+  ],
+  "music": [
+   "Arr. from Giovanni P. da Palestrina, 1591"
+  ]
+ },
+ "202": {
+  "words": [
+   "Cento, based on John Mason Neale, 1854"
+  ],
+  "music": [
+   "J. Baptiste Calkin, 1872"
+  ]
+ },
+ "203": {
+  "words": [
+   "Christian F. Gellert, 1757",
+   "Tr. by Frances E. Cox, 1841, alt."
+  ],
+  "music": [
+   "Henry J. Gauntlett, 1852"
+  ]
+ },
+ "204": {
+  "words": [
+   "Christopher Wordsworth, 1862"
+  ],
+  "music": [
+   "Thomas John Williams, 1890"
+  ]
+ },
+ "205": {
+  "words": [
+   "Charles Wesley, 1789"
+  ],
+  "music": [
+   "Robert Williams, 1817"
+  ]
+ },
+ "206": {
+  "words": [
+   "Robert Lowry, 1874"
+  ],
+  "music": []
+ },
+ "207": {
+  "words": [
+   "Martin Luther, 1524, cento",
+   "Tr. by Richard Massie, 1854, alt."
+  ],
+  "music": [
+   "Based on \"Christ ist erstanden, c. 1100"
+  ]
+ },
+ "208": {
+  "words": [
+   "Patrick Miller Kirkland, b. 1857"
+  ],
+  "music": [
+   "David Evans, 1874–1948"
+  ]
+ },
+ "209": {
+  "words": [
+   "Thomas Hastings, 1831"
+  ],
+  "music": [
+   "Thomas Hastings, 1831"
+  ]
+ },
+ "210": {
+  "words": [
+   "Gottfried W. Sacer, 1661, cento",
+   "Tr. by Frances E. Cox, 1841, alt."
+  ],
+  "music": [
+   "Hamburg, 1598"
+  ]
+ },
+ "211": {
+  "words": [
+   "Christopher Wordsworth, 1862"
+  ],
+  "music": [
+   "William S. Bambridge, 1872"
+  ]
+ },
+ "212": {
+  "words": [
+   "The Venerable Bede, 673–735",
+   "Tr. by Benjamin Webb, 1854, alt."
+  ],
+  "music": [
+   "Geistliche Kirchengesang, Cologne, 1623"
+  ]
+ },
+ "213": {
+  "words": [
+   "Frances R. Havergal, 1871"
+  ],
+  "music": [
+   "Frances R. Havergal, 1871"
+  ]
+ },
+ "214": {
+  "words": [
+   "Cecil Frances Alexander, 1852, 1858"
+  ],
+  "music": [
+   "Arthur Cottman, 1872"
+  ]
+ },
+ "215": {
+  "words": [
+   "Thomas Relly, 1820"
+  ],
+  "music": [
+   "Jeremiah Clark, 1670–1707"
+  ]
+ },
+ "216": {
+  "words": [
+   "Matthew Bridges, 1851"
+  ],
+  "music": [
+   "Sir George J. Elvey, 1868"
+  ]
+ },
+ "217": {
+  "words": [],
+  "music": [
+   "William H. Monk, 1871"
+  ]
+ },
+ "218": {
+  "words": [
+   "Edward Perronet, 1779, 1780",
+   "St.6 added by John Rippon, 1787"
+  ],
+  "music": [
+   "Oliver Holden, 1793"
+  ]
+ },
+ "220": {
+  "words": [
+   "St. 1 3, Tobias Clausnitzer, 1663",
+   "St. 4, anon., 1707",
+   "Tr. by Catherine Winkworth, 1858",
+   "Tr., st. 4, anon."
+  ],
+  "music": [
+   "Johann R. Ahle, 1664"
+  ]
+ },
+ "221": {
+  "words": [
+   "Horatius Bonar, 1846"
+  ],
+  "music": []
+ },
+ "222": {
+  "words": [
+   "Isaac Watts, 1709, cento"
+  ],
+  "music": [
+   "Sir John Goss, 1853"
+  ]
+ },
+ "223": {
+  "words": [
+   "Charles Wesley, 1742"
+  ],
+  "music": [
+   "Louis Edson, 1782"
+  ]
+ },
+ "224": {
+  "words": [
+   "James Montgomery, 1821, 1828"
+  ],
+  "music": []
+ },
+ "225": {
+  "words": [
+   "Thomas Kelly, 1806"
+  ],
+  "music": [
+   "Lowell Mason, 1840"
+  ]
+ },
+ "226": {
+  "words": [
+   "Charles Wesley, 1746"
+  ],
+  "music": [
+   "Arr. from Sir John Goss by Uzziah C. Burnap, 1874"
+  ]
+ },
+ "227": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Lowell Mason, 1830"
+  ]
+ },
+ "228": {
+  "words": [
+   "Thomas Kelly, 1809"
+  ],
+  "music": [
+   "Albert L. Peace, 1885"
+  ]
+ },
+ "229": {
+  "words": [
+   "Irish Psalter, 1898"
+  ],
+  "music": [
+   "Arthur Page, b. 1846"
+  ]
+ },
+ "230": {
+  "words": [
+   "Reformed Presbyterian Book of Psalms, 1940"
+  ],
+  "music": [
+   "Lowell Mason, 1792–1872",
+   "Harmonized by Wilfred G. Clelland, 1958"
+  ]
+ },
+ "231": {
+  "words": [
+   "Philipp Nicolai, 1599",
+   "Tr. by Catherine Winkworth, 1858, 1863"
+  ],
+  "music": [
+   "Philipp Nicolai, 1599"
+  ]
+ },
+ "232": {
+  "words": [
+   "Sir Edward Denny, 1842"
+  ],
+  "music": [
+   "James Walch, 1860"
+  ]
+ },
+ "233": {
+  "words": [
+   "Laurentius Laurenti, 1700",
+   "Tr. by Sarah B. Findlater, 1854"
+  ],
+  "music": [
+   "Henry Smart, 1836"
+  ]
+ },
+ "234": {
+  "words": [
+   "Henry Alford, 1867"
+  ],
+  "music": [
+   "John B. Dykes, 1875"
+  ]
+ },
+ "235": {
+  "words": [
+   "Frances R. Havergal, 1872"
+  ],
+  "music": []
+ },
+ "236": {
+  "words": [
+   "John Brownlie, 1907; based on the Greek"
+  ],
+  "music": [
+   "William Jones, 1789"
+  ]
+ },
+ "237": {
+  "words": [
+   "John Cennick, 1752",
+   "Arr. and alt. by Martin Madan, 1760"
+  ],
+  "music": [
+   "J. F. Wade's Cantus Diversi, 1751"
+  ]
+ },
+ "238": {
+  "words": [
+   "John Ross Macduff, 1818–1895"
+  ],
+  "music": [
+   "Joachim Neander, 1680"
+  ]
+ },
+ "239": {
+  "words": [
+   "Based on Scottish Psalter, 1650"
+  ],
+  "music": [
+   "Sir George J. Elvey, 1868"
+  ]
+ },
+ "240": {
+  "words": [
+   "St. 1, anon., 1802",
+   "St. 2 4, Thomas Cotterill, 1820",
+   "William B. Collyer, 1812"
+  ],
+  "music": [
+   "Melody by Martin Luther, 1483–1546;",
+   "Geistliche Lieder, Wittenberg, 1535"
+  ]
+ },
+ "241": {
+  "words": [
+   "John Newton, 1774"
+  ],
+  "music": [
+   "Arr. from a Gregorian chant for the",
+   "Bristol Tune Book, 1876"
+  ]
+ },
+ "242": {
+  "words": [
+   "Tr. by Sir Walter Scott, 1805"
+  ],
+  "music": [
+   "John B. Dykes, 1861"
+  ]
+ },
+ "243": {
+  "words": [
+   "Lawrence Tuttiett, 1854"
+  ],
+  "music": [
+   "John B. Dykes, 1861"
+  ]
+ },
+ "244": {
+  "words": [
+   "Thomas Benson Pollock, 1836–1896"
+  ],
+  "music": [
+   "John Henry Gower, 1855–1922"
+  ]
+ },
+ "245": {
+  "words": [
+   "John Stocker, 1777"
+  ],
+  "music": [
+   "Arr. from Louis M. Gottschalk, 1867"
+  ]
+ },
+ "246": {
+  "words": [
+   "Paul Gerhardt, 1648",
+   "Tr. by John Christian Jacobi,",
+   "and Augustus M. Toplady, 1776"
+  ],
+  "music": [
+   "Louis Bourgeois, 1551"
+  ]
+ },
+ "247": {
+  "words": [
+   "Heinrich Held, c. 1664",
+   "Tr. by Charles"
+  ],
+  "music": [
+   "Charles F. Gounod, 1872"
+  ]
+ },
+ "248": {
+  "words": [
+   "George Rawson, 1807–1889"
+  ],
+  "music": [
+   "Clement C. Scholefield, 1839–1904"
+  ]
+ },
+ "249": {
+  "words": [
+   "Tr. by Ray Palmer, 1858"
+  ],
+  "music": [
+   "Johann G. Braun, 1675"
+  ]
+ },
+ "250": {
+  "words": [
+   "Isaac Watts, 1709"
+  ],
+  "music": [
+   "Henry K. Oliver, 1832"
+  ]
+ },
+ "251": {
+  "words": [
+   "Tr. cento"
+  ],
+  "music": [
+   "Arr. from Ignaz J. Pleyel, 1815"
+  ]
+ },
+ "252": {
+  "words": [
+   "Frances R. Havergal, 1872"
+  ],
+  "music": [
+   "John H. Gower, 1890"
+  ]
+ },
+ "256": {
+  "words": [
+   "Mary A. Lathbury, 1877"
+  ],
+  "music": [
+   "William F. Sherwin, 1826–1888"
+  ]
+ },
+ "257": {
+  "words": [
+   "Edwin Hodder, 1863"
+  ],
+  "music": [
+   "Gottfried W. Fink, 1842"
+  ]
+ },
+ "258": {
+  "words": [
+   "William Cowper, 1779"
+  ],
+  "music": [
+   "Thomas Hastings, 1837"
+  ]
+ },
+ "259": {
+  "words": [
+   "Anne Steele, 1760"
+  ],
+  "music": [
+   "John B. Dykes, 1875"
+  ]
+ },
+ "260": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "William Tans'ur, 1740"
+  ]
+ },
+ "261": {
+  "words": [
+   "Thomas T. Lynch, 1855"
+  ],
+  "music": [
+   "Edward Bunnett, 1887"
+  ]
+ },
+ "262": {
+  "words": [
+   "St.1 2, Benjamin Beddome, 1787;",
+   "alt. by Thomas Cotterill, 1819"
+  ],
+  "music": [
+   "William Gardiner's Sacred Melodies, 1815"
+  ]
+ },
+ "263": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "Lowell Mason, 1830"
+  ]
+ },
+ "264": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "George Coles, 1792–1858"
+  ]
+ },
+ "265": {
+  "words": [
+   "John Fawcett, 1782"
+  ],
+  "music": [
+   "Arr. from William Gardiner, 1812"
+  ]
+ },
+ "266": {
+  "words": [
+   "Sir Henry W. Baker, 1861"
+  ],
+  "music": [
+   "Richard R. Chope, 1862"
+  ]
+ },
+ "267": {
+  "words": [
+   "William Walsham How, 1867"
+  ],
+  "music": [
+   "Meiningen Gesangbuch, 1693"
+  ]
+ },
+ "268": {
+  "words": [
+   "Tr. by John Mason Neale,",
+   "Alt. in Hymns Ancient and Modern, 1861"
+  ],
+  "music": [
+   "Henry Smart, 1867"
+  ]
+ },
+ "269": {
+  "words": [
+   "John Newton, 1779"
+  ],
+  "music": [
+   "Franz Josef Haydn, 1797"
+  ]
+ },
+ "270": {
+  "words": [
+   "Samuel J. Stone, 1866"
+  ],
+  "music": [
+   "Samuel S. Wesley, 1864"
+  ]
+ },
+ "271": {
+  "words": [
+   "Isaac Watts, 1707"
+  ],
+  "music": []
+ },
+ "272": {
+  "words": [
+   "Scottish Paraphrases, 1781"
+  ],
+  "music": [
+   "Moore's Psalm Singer's Pocket Companion, 1756"
+  ]
+ },
+ "273": {
+  "words": [
+   "Isaac Watts, 1674–1748"
+  ],
+  "music": [
+   "William Leighton, c. 1614",
+   "reset by Harry E. Wooldridge, 1845–1917"
+  ]
+ },
+ "274": {
+  "words": [
+   "Thomas Hastings, 1831"
+  ],
+  "music": [
+   "Lowell Mason, 1830"
+  ]
+ },
+ "275": {
+  "words": [
+   "Thomas Kelly, 1806"
+  ],
+  "music": [
+   "Thomas Hastings, 1880"
+  ]
+ },
+ "276": {
+  "words": [
+   "Tate and Brady's New Version, 1696; 1698"
+  ],
+  "music": [
+   "Samuel Arnold, 1740–1802"
+  ]
+ },
+ "277": {
+  "words": [
+   "Adapted from Isaac Watts, 1707,",
+   "as in Scottish Paraphrases, 1781"
+  ],
+  "music": [
+   "Hymns and Sacred Poems, Dublin, 1749"
+  ]
+ },
+ "278": {
+  "words": [
+   "Thomas Benson Pollock, 1871; alt, in",
+   "Hymns Ancient and Modern, 1875"
+  ],
+  "music": [
+   "John Henry Gower, 1891"
+  ]
+ },
+ "279": {
+  "words": [
+   "Associate Reformed Presbyterian Psalter, 1931"
+  ],
+  "music": []
+ },
+ "280": {
+  "words": [
+   "Timothy Dwight, 1800"
+  ],
+  "music": [
+   "Samuel Stanley, 1805"
+  ]
+ },
+ "281": {
+  "words": [
+   "William Walsham How, 1864; text of 1875"
+  ],
+  "music": [
+   "Sir Joseph Barnby, 1868"
+  ]
+ },
+ "282": {
+  "words": [
+   "Philip Doddridge, 1702–1751,"
+  ],
+  "music": [
+   "George Augustus Löhr, 1821–1897"
+  ]
+ },
+ "283": {
+  "words": [
+   "James Montgomery, 1771–1854"
+  ],
+  "music": [
+   "John B. Dykes, 1823–1879"
+  ]
+ },
+ "284": {
+  "words": [
+   "Arr. and tr. by John Mason Neale, 1862"
+  ],
+  "music": [
+   "Sir Arthur S. Sullivan, 1872"
+  ]
+ },
+ "285": {
+  "words": [
+   "John Fawcett, 1782"
+  ],
+  "music": [
+   "(FIRST TUNE) 285",
+   "Lowell Mason, 1832"
+  ]
+ },
+ "286": {
+  "words": [
+   "Anon., 1625; tr. by",
+   "Theodore Baker, 1851–1934"
+  ],
+  "music": [
+   "in The Collection, Adrianus Valerius, 1625"
+  ]
+ },
+ "287": {
+  "words": [
+   "Thomas H. Gill, 1864"
+  ],
+  "music": [
+   "Sir Joseph Barnby, 1887"
+  ]
+ },
+ "288": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Charles Hubert Hastings Parry, 1848–1918"
+  ]
+ },
+ "289": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Charles G. Goodrich, b. 1869"
+  ]
+ },
+ "290": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Arr. from Sir John Goss by Uzziah C. Burnap, 1874"
+  ]
+ },
+ "291": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Joseph F.. Sweetser, 1825–1873"
+  ]
+ },
+ "292": {
+  "words": [
+   "Isaac Watts, 1719; st. 5, line 2, alt."
+  ],
+  "music": [
+   "Arr. from an old Scottish melody",
+   "by Lowell Mason, 1830"
+  ]
+ },
+ "293": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "The Scottish Psalter, 1615"
+  ]
+ },
+ "294": {
+  "words": [
+   "John Milton, 1608–1674"
+  ],
+  "music": [
+   "Jeremiah Clark, 1670–1707"
+  ]
+ },
+ "295": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "William H. Doane, 1832–1916"
+  ]
+ },
+ "296": {
+  "words": [
+   "Johann Heermann, 1630",
+   "Tr. by Catherine Winkworth, 1858"
+  ],
+  "music": [
+   "Alt. from As hymnodus sacer, Leipzig, 1625"
+  ]
+ },
+ "297": {
+  "words": [
+   "Albert Midlane, 1858"
+  ],
+  "music": [
+   "Arthur H. Brown, 1863"
+  ]
+ },
+ "298": {
+  "words": [
+   "Benjamin Beddome, 1769"
+  ],
+  "music": [
+   "Psalmodia Evangelica, 1789"
+  ]
+ },
+ "299": {
+  "words": [
+   "James Montgomery, 1819"
+  ],
+  "music": [
+   "Isaac Smith, c. 1770"
+  ]
+ },
+ "300": {
+  "words": [
+   "James Montgomery, 1818, 1853"
+  ],
+  "music": [
+   "Walter Bond Gilbert, 1829–1910"
+  ]
+ },
+ "301": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "William Croft, 1678–1727"
+  ]
+ },
+ "302": {
+  "words": [
+   "Isaac Watts, 1719; st. 4 arr."
+  ],
+  "music": [
+   "John Darwall, 1770"
+  ]
+ },
+ "303": {
+  "words": [
+   "From PSALM 84",
+   "Tate and Brady's New Version, 1696, 1698"
+  ],
+  "music": []
+ },
+ "304": {
+  "words": [
+   "Benjamin Schmolck, 1732, cento",
+   "Tr. by Catherine Winkworth, 1863, alt."
+  ],
+  "music": [
+   "Joachim Neander, 1680"
+  ]
+ },
+ "305": {
+  "words": [
+   "Associate Reformed Presbyterian Psalter, 1931"
+  ],
+  "music": []
+ },
+ "306": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Traditional Finnish melody, har. by",
+   "David Evans, 1927"
+  ]
+ },
+ "307": {
+  "words": [
+   "United Presbyterian Book of Psalms, 1871"
+  ],
+  "music": [
+   "Congregational Church Music, 1853"
+  ]
+ },
+ "308": {
+  "words": [
+   "Gerhard Tersteegen, 1723",
+   "Tr. by John Wesley, 1739, alt. and arr."
+  ],
+  "music": [
+   "St. Albans Tune Book, 1875"
+  ]
+ },
+ "309": {
+  "words": [
+   "William Cowper, 1769"
+  ],
+  "music": [
+   "Ralph Harrison, 1784"
+  ]
+ },
+ "310": {
+  "words": [
+   "Horatius Bonar, 1855"
+  ],
+  "music": [
+   "Frederick C. Atkinson, c. 1870"
+  ]
+ },
+ "311": {
+  "words": [
+   "Lady Lucy E. G. Whitmore, 1824"
+  ],
+  "music": [
+   "Sir Joseph Barnby, 1872"
+  ]
+ },
+ "312": {
+  "words": [
+   "Tr. by Catherine"
+  ],
+  "music": [
+   "Pensum Sacrum, 1648",
+   "Arr. by Johann Sebastian Bach, 1685–1750"
+  ]
+ },
+ "313": {
+  "words": [
+   "James Montgomery, 1812"
+  ],
+  "music": [
+   "Arthur H. Brown, 1876"
+  ]
+ },
+ "314": {
+  "words": [
+   "Reginald Heber, 1811; text of 1827"
+  ],
+  "music": [
+   "John B. Dykes, 1865"
+  ]
+ },
+ "315": {
+  "words": [
+   "Gerhard Tersteegen, 1729",
+   "Tr. by Frederick W. Foster",
+   "and John Miller, 1789"
+  ],
+  "music": [
+   "Joachim Neander, 1680"
+  ]
+ },
+ "316": {
+  "words": [
+   "John Ellerton, 1866; text of 1868"
+  ],
+  "music": [
+   "Edward J. Hopkins, 1869"
+  ]
+ },
+ "319": {
+  "words": [
+   "Anon.,1773 (ascribed to John Fawcett)"
+  ],
+  "music": [
+   "Arr. from a Sicilian melody"
+  ]
+ },
+ "320": {
+  "words": [
+   "John Newton, 1774; each st"
+  ],
+  "music": [
+   "Lowell Mason, 1824"
+  ]
+ },
+ "321": {
+  "words": [
+   "Christopher Wordsworth, 1862"
+  ],
+  "music": [
+   "Arr. from a German melody by Lowell Mason, 1839"
+  ]
+ },
+ "322": {
+  "words": [
+   "Philip Doddridge, 1737; alt. by",
+   "Thomas Cotterill, 1819, and others"
+  ],
+  "music": [
+   "William Gardiner's Sacred Melodies, 1815"
+  ]
+ },
+ "323": {
+  "words": [
+   "Charles Wesley, 1763"
+  ],
+  "music": [
+   "John B. Dykes, 1875"
+  ]
+ },
+ "324": {
+  "words": [
+   "William Walsham How, 1871"
+  ],
+  "music": [
+   "Musikalisches Handbuch, Hamburg, 1690"
+  ]
+ },
+ "325": {
+  "words": [
+   "Hayward, in Dobell's Selection», 1806"
+  ],
+  "music": [
+   "Arr. from F. J. C. Schneider",
+   "by Lowell Mason, 1841"
+  ]
+ },
+ "326": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "Arr. by Ralph Harrison, 1784,",
+   "from Thomas A. Arne, 1762"
+  ]
+ },
+ "327": {
+  "words": [
+   "John Ellerton, 1867"
+  ],
+  "music": []
+ },
+ "328": {
+  "words": [
+   "Greville Phillimore, 1863; st.1, lines 1,2, alt."
+  ],
+  "music": [
+   "Edward J. Hopkins, 1872"
+  ]
+ },
+ "329": {
+  "words": [
+   "recast by Earl Nelson, 1864"
+  ],
+  "music": [
+   "The Parish Choir, 1850"
+  ]
+ },
+ "330": {
+  "words": [
+   "Charles Wesley, 1740"
+  ],
+  "music": [
+   "Charles F. Gounod, 1872"
+  ]
+ },
+ "331": {
+  "words": [
+   "Thomas Ken, 1695; text of 1709"
+  ],
+  "music": [
+   "François H. Barthélémon, 1791"
+  ]
+ },
+ "332": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "Samuel Stanley, 1800"
+  ]
+ },
+ "333": {
+  "words": [
+   "Benjamin Schmolck, 1714",
+   "Tr. by Catherine Winkworth, 1858"
+  ],
+  "music": [
+   "Uzziah C. Burnap, 1869"
+  ]
+ },
+ "334": {
+  "words": [
+   "F. R. L. von Canitz, 1700",
+   "Tr. by Henry J. Buckoll, 1841; st. 5, alt."
+  ],
+  "music": [
+   "Arr. from Franz Josef Haydn, 1791"
+  ]
+ },
+ "335": {
+  "words": [
+   "Henry F. Lyte, 1847"
+  ],
+  "music": [
+   "William H. Monk, 1861"
+  ]
+ },
+ "336": {
+  "words": [
+   "Henry Twells, 1868; st. 1, line 1, alt."
+  ],
+  "music": [
+   "Heilige Seelenlust, Breslau, 1657"
+  ]
+ },
+ "337": {
+  "words": [
+   "John Cennick, 1741"
+  ],
+  "music": [
+   "Joseph Jowett, 1784–1856"
+  ]
+ },
+ "338": {
+  "words": [
+   "John Ellerton, 1870"
+  ],
+  "music": [
+   "Clement C. Scholefield, 1874"
+  ]
+ },
+ "339": {
+  "words": [
+   "Ambrose of Milan, 340–397",
+   "Tr. by John Mason Neale, 1852, alt."
+  ],
+  "music": [
+   "Nikolaus Herman, 1560"
+  ]
+ },
+ "340": {
+  "words": [
+   "James Edmeston, 1820"
+  ],
+  "music": [
+   "George C. Stebbins, 1878"
+  ]
+ },
+ "341": {
+  "words": [
+   "Thomas Ken, 1695; text of 1709"
+  ],
+  "music": [
+   "Alt. from Thomas Tallis, 1560"
+  ]
+ },
+ "342": {
+  "words": [
+   "Tr. by John Mason Neale, 1853, 1862"
+  ],
+  "music": [
+   "Arthur H. Brown, 1862"
+  ]
+ },
+ "343": {
+  "words": [],
+  "music": [
+   "William F. Sherwin, 1877"
+  ]
+ },
+ "344": {
+  "words": [
+   "William Mercer, 1864, st. 2",
+   "Richard Whately, 1787–1863, st. 3"
+  ],
+  "music": [
+   "John Ambrose Lloyd, 1815–1874"
+  ]
+ },
+ "345": {
+  "words": [
+   "Fanny J. Crosby, 1876"
+  ],
+  "music": [
+   "from the Bristol Tune Book, 1876"
+  ]
+ },
+ "349": {
+  "words": [
+   "James D. Burns, 1856"
+  ],
+  "music": [
+   "Samuel S. Wesley, 1864"
+  ]
+ },
+ "350": {
+  "words": [
+   "Philip Doddridge, 1755"
+  ],
+  "music": [
+   "Sir Joseph Barnby, 1881"
+  ]
+ },
+ "351": {
+  "words": [
+   "Thomas Haweis, 1808; alt. 1817"
+  ],
+  "music": [
+   "John Ambrose Lloyd, 1873"
+  ]
+ },
+ "352": {
+  "words": [
+   "Williaa Robertson, 1861"
+  ],
+  "music": [
+   "Heilige Seelenlust, Breslau, 1657"
+  ]
+ },
+ "353": {
+  "words": [
+   "Calvin A. Busch, 1954"
+  ],
+  "music": [
+   "Calvin A. Busch, 1954",
+   "Harmonized by Esther J. Roskamp, 1960"
+  ]
+ },
+ "354": {
+  "words": [
+   "John Keble, 1857; alt."
+  ],
+  "music": [
+   "William L. Viner, 1845"
+  ]
+ },
+ "355": {
+  "words": [
+   "Tr. by Catherine Winkworth, 1869"
+  ],
+  "music": [
+   "Sir Joseph Barnby, 1872"
+  ]
+ },
+ "356": {
+  "words": [
+   "Edward H. Bickersteth, 1872"
+  ],
+  "music": [
+   "Arr. from Felix Mendelssohn Bartholdy, 1835"
+  ]
+ },
+ "357": {
+  "words": [
+   "Edward H. Bickersteth, 1862"
+  ],
+  "music": [
+   "Richard Redhead, 1853"
+  ]
+ },
+ "358": {
+  "words": [
+   "Reginald Heber, 1827"
+  ],
+  "music": [
+   "John S. B. Hodges, 1869"
+  ]
+ },
+ "359": {
+  "words": [
+   "Scottish Paraphrases, 1781"
+  ],
+  "music": [
+   "Arr. by Edward Miller, 1790"
+  ]
+ },
+ "360": {
+  "words": [
+   "James Montgomery, 1825"
+  ],
+  "music": [
+   "Arthur Cottman, 1874"
+  ]
+ },
+ "361": {
+  "words": [
+   "Thomas Aquinas, c. 1260",
+   "Tr. by Alexander R. Thompson, 1883"
+  ],
+  "music": [
+   "Gerald F. Cobb, 1838–1904"
+  ]
+ },
+ "362": {
+  "words": [
+   "John Brownlie, 1907; based on the Greek"
+  ],
+  "music": [
+   "Johann Crüger, 1653"
+  ]
+ },
+ "363": {
+  "words": [
+   "Aaron R. Wolfe, 1858"
+  ],
+  "music": [
+   "Boston, 1850"
+  ]
+ },
+ "364": {
+  "words": [
+   "St. 1 3, Anon; st.4 5, James Montgomery, 1825"
+  ],
+  "music": [
+   "John B. Dykes, 1866"
+  ]
+ },
+ "365": {
+  "words": [
+   "Tr. by Robert Campbell, 1849; alt."
+  ],
+  "music": [
+   "Sir George J. Elvey, 1859"
+  ]
+ },
+ "366": {
+  "words": [
+   "Godfrey Thring, 1877"
+  ],
+  "music": [
+   "Edwin Drewett, 1887"
+  ]
+ },
+ "367": {
+  "words": [
+   "William Walsham How, 1864"
+  ],
+  "music": [
+   "Boston, 1850"
+  ]
+ },
+ "368": {
+  "words": [
+   "Robert Murray, 1898"
+  ],
+  "music": [
+   "John Zundel, 1870"
+  ]
+ },
+ "370": {
+  "words": [
+   "Priscilla J. Owens, 1829–1899"
+  ],
+  "music": [
+   "William J. Kirkpatrick, 1838–1921"
+  ]
+ },
+ "371": {
+  "words": [
+   "Samuel Wolcott, 1869"
+  ],
+  "music": [
+   "Johann G. Braun, 1675"
+  ]
+ },
+ "372": {
+  "words": [
+   "William Shrubsole, 1795"
+  ],
+  "music": [
+   "Psalmodia Evangelica, 1789"
+  ]
+ },
+ "373": {
+  "words": [
+   "William Williams, 1772; all stanzas alt."
+  ],
+  "music": [
+   "William H. Monk, 1871"
+  ]
+ },
+ "374": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "Arr. from Frederick M. A. Venua, c. 1810"
+  ]
+ },
+ "375": {
+  "words": [
+   "Ralph Wardlaw, 1800"
+  ],
+  "music": [
+   "Lowell Mason, 1830"
+  ]
+ },
+ "376": {
+  "words": [
+   "John Marriott, c. 1813; st. 4, line 1, alt."
+  ],
+  "music": []
+ },
+ "377": {
+  "words": [
+   "Edward H. Bickersteth, 1899"
+  ],
+  "music": [
+   "Sir Arthur S. Sullivan, 1897"
+  ]
+ },
+ "378": {
+  "words": [
+   "George W. Doane, 1848"
+  ],
+  "music": [
+   "J. Baptiste Calkin, 1872"
+  ]
+ },
+ "379": {
+  "words": [
+   "Mary C. Gates, 1890"
+  ],
+  "music": [
+   "Edwin Drewett, 1887"
+  ]
+ },
+ "380": {
+  "words": [
+   "Bourne H. Draper, 1803"
+  ],
+  "music": [
+   "Heinrich C. Zeuner, 1832"
+  ]
+ },
+ "381": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "William Shrubsole, 1779",
+   "Alt. from The New Christian Hymnal, 1929"
+  ]
+ },
+ "382": {
+  "words": [
+   "Thomas Kelly, 1820"
+  ],
+  "music": [
+   "Thomas Hastings, 1830"
+  ]
+ },
+ "383": {
+  "words": [
+   "Reginald Heber, 1819"
+  ],
+  "music": [
+   "Lowell Mason, 1823"
+  ]
+ },
+ "384": {
+  "words": [
+   "James Montgomery, 1848; st. 4, lines 2,3, alt."
+  ],
+  "music": [
+   "Henry S. Cutler, 1872"
+  ]
+ },
+ "386": {
+  "words": [
+   "William Hurn, 1813, alt."
+  ],
+  "music": [
+   "Arr. from F. J. C. Schneider"
+  ]
+ },
+ "387": {
+  "words": [
+   "Katherine Hankey, 1866"
+  ],
+  "music": [
+   "Fischer, 1869"
+  ]
+ },
+ "388": {
+  "words": [
+   "Samuel F. Smith, 1831; alt. by Thomas Hastings"
+  ],
+  "music": [
+   "Lowell Mason, 1831"
+  ]
+ },
+ "389": {
+  "words": [
+   "John Mason Neale, 1862;"
+  ],
+  "music": []
+ },
+ "390": {
+  "words": [
+   "Joseph Swain, 1792"
+  ],
+  "music": [
+   "Arr. from a Gregorian chant for the",
+   "Bristol Tune Book, 1876"
+  ]
+ },
+ "391": {
+  "words": [
+   "Henry Burton, 1878"
+  ],
+  "music": [
+   "Robert Lowry, 1872"
+  ]
+ },
+ "392": {
+  "words": [
+   "Charles Wesley, 1750"
+  ],
+  "music": [
+   "Louis Edson, 1782"
+  ]
+ },
+ "394": {
+  "words": [
+   "Erdmann Neumeister, 1718",
+   "Tr., cento"
+  ],
+  "music": [
+   "Erdmann Neumeister, 1718",
+   "Esther J. Roskamp, 1960"
+  ]
+ },
+ "395": {
+  "words": [
+   "John M. Wigner, 1871"
+  ],
+  "music": [
+   "Frederick C. Maker, 1881"
+  ]
+ },
+ "397": {
+  "words": [
+   "Anon., c. 1904"
+  ],
+  "music": [
+   "Edward J. Hopkins, 1887"
+  ]
+ },
+ "398": {
+  "words": [
+   "Augustus M. Toplady, 1740–1778"
+  ],
+  "music": [
+   "Arr. by Ralph Harrison, 1784,",
+   "from Thomas A. Arne, 1762"
+  ]
+ },
+ "399": {
+  "words": [
+   "Christian L. Scheidt, 1742, cento"
+  ],
+  "music": [
+   "Justin H. Knecht, 1796"
+  ]
+ },
+ "400": {
+  "words": [
+   "Robert Robinson, 1758"
+  ],
+  "music": [
+   "Asahel Nettleton, 1825"
+  ]
+ },
+ "401": {
+  "words": [
+   "Philip Doddridge, 1755"
+  ],
+  "music": [
+   "Isaac Smith, c. 1770"
+  ]
+ },
+ "402": {
+  "words": [
+   "John Newton, 1779"
+  ],
+  "music": [
+   "Traditional American melody",
+   "Arr. by Edwin O. Excell,1851–1921"
+  ]
+ },
+ "403": {
+  "words": [
+   "Horatius Bonar, 1861; alt."
+  ],
+  "music": [
+   "George William Martin, 1862",
+   "Har. by Sir Arthur S. Sullivan, 1874"
+  ]
+ },
+ "404": {
+  "words": [
+   "Ellerton, 1871"
+  ],
+  "music": [
+   "Meiningen Gesangbuch, 1693"
+  ]
+ },
+ "405": {
+  "words": [
+   "William C. Dix, 1867"
+  ],
+  "music": []
+ },
+ "406": {
+  "words": [
+   "Lewis Hartsough, 1872"
+  ],
+  "music": [
+   "Lewis Hartsough, 1872"
+  ]
+ },
+ "407": {
+  "words": [
+   "Thomas Raffles, 1831"
+  ],
+  "music": [
+   "Charles H. Gabriel, 1856–1932"
+  ]
+ },
+ "408": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Robert Roberts, b. 1863"
+  ]
+ },
+ "409": {
+  "words": [
+   "Tr. by Carl Döving, 1909"
+  ],
+  "music": [
+   "Schumann's Gesangbuch, 1539"
+  ]
+ },
+ "410": {
+  "words": [
+   "Ray Palmer, 1864"
+  ],
+  "music": [
+   "Arr. by Sir John A. Stevenson",
+   "from Dimitri Bortniansky, 1818"
+  ]
+ },
+ "411": {
+  "words": [
+   "Horatius Bonar, 1866"
+  ],
+  "music": [
+   "Ann B. Spratt, 1866"
+  ]
+ },
+ "412": {
+  "words": [
+   "Sir Henry W. Raker, 1868"
+  ],
+  "music": [
+   "William Daman, 1579"
+  ]
+ },
+ "413": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "Arr. from a Gregorian chant by Lowell Mason, 1824"
+  ]
+ },
+ "414": {
+  "words": [
+   "William Walsham How, 1867"
+  ],
+  "music": [
+   "Justin H. Knecht, 1799, and",
+   "Edward Husband, 1871"
+  ]
+ },
+ "415": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Richard Redhead, 1853"
+  ]
+ },
+ "416": {
+  "words": [
+   "Cornelius Elven, 1852"
+  ],
+  "music": [
+   "Alt. from Jeremiah Clark, 1701"
+  ]
+ },
+ "417": {
+  "words": [
+   "From",
+   "The Panlter, 1912"
+  ],
+  "music": [
+   "Arr. from Ludwig van Beethoven, 1807"
+  ]
+ },
+ "418": {
+  "words": [
+   "Thomas Benson Pollock, 1889"
+  ],
+  "music": []
+ },
+ "420": {
+  "words": [],
+  "music": [
+   "William Owen, 1814–1803"
+  ]
+ },
+ "421": {
+  "words": [
+   "Augustus M. Toplady, 1776",
+   "St. 4, line 2, alt. by Thomas Cotterill, 1815"
+  ],
+  "music": [
+   "Thomas Hastings, 1830"
+  ]
+ },
+ "422": {
+  "words": [
+   "Isaac Watts, 1709",
+   "Scottish Paraphrases, 1781"
+  ],
+  "music": [
+   "Lowell Mason, 1832"
+  ]
+ },
+ "423": {
+  "words": [
+   "John Newton, 1779"
+  ],
+  "music": [
+   "Arthur Cottman, 1874"
+  ]
+ },
+ "424": {
+  "words": [
+   "Frances R. Havergal, 1874"
+  ],
+  "music": [
+   "Ethelbert W. Bullinger, 1874"
+  ]
+ },
+ "425": {
+  "words": [
+   "Joseph Grigg, 1765",
+   "Alt. by Benjamin Francis, 1787"
+  ],
+  "music": [
+   "Thomas B. Southgate, 1855"
+  ]
+ },
+ "426": {
+  "words": [
+   "Charles Wesley, 1749"
+  ],
+  "music": [
+   "Old melody, arr. in Easy Hymn Tunes, 1851"
+  ]
+ },
+ "428": {
+  "words": [
+   "John R. Wreford, 1837"
+  ],
+  "music": [
+   "William Schulthes, 1871"
+  ]
+ },
+ "429": {
+  "words": [
+   "Isaac Watts, 1709"
+  ],
+  "music": [
+   "Arr. from Carl G. Gläser by Lowell Mason, 1839"
+  ]
+ },
+ "430": {
+  "words": [
+   "Horatius Bonar, 1848"
+  ],
+  "music": [
+   "Joseph P. Holbrook, 1865"
+  ]
+ },
+ "431": {
+  "words": [
+   "Charlotte Elliott, 1836"
+  ],
+  "music": [
+   "William B. Bradbury, 1849"
+  ]
+ },
+ "432": {
+  "words": [
+   "J. Wilbur Chapman, 1910"
+  ],
+  "music": [
+   "Rowland Hugh Prichard, 1855"
+  ]
+ },
+ "433": {
+  "words": [
+   "James G. Small, 1866"
+  ],
+  "music": [
+   "Sir Arthur S. Sullivan, 1875"
+  ]
+ },
+ "434": {
+  "words": [
+   "Philipp Nicolai, 1597"
+  ],
+  "music": [
+   "Arr. Johann Sebastian Bach, c. 1730"
+  ]
+ },
+ "437": {
+  "words": [
+   "Ralph Wardlaw, 1817"
+  ],
+  "music": [
+   "H. A. César Malan, 1827"
+  ]
+ },
+ "438": {
+  "words": [
+   "Henry Harbaugh, 1850"
+  ],
+  "music": [
+   "Robert Jackson, 1894"
+  ]
+ },
+ "439": {
+  "words": [
+   "Count Nikolaus Ludwig von Zinzendorf, 1739",
+   "Tr. by John Wesley, 1740; lt."
+  ],
+  "music": [
+   "William Gardiner's Sacred Melodies, 1815"
+  ]
+ },
+ "440": {
+  "words": [
+   "Augustus M. Toplady, 1740–1778"
+  ],
+  "music": [
+   "William Croft, 1678–1727"
+  ]
+ },
+ "441": {
+  "words": [
+   "Horatius Bonar, 1857"
+  ],
+  "music": [
+   "John Darwall, 1770"
+  ]
+ },
+ "442": {
+  "words": [
+   "Isaac Watts, 1674–1748",
+   "Alt., Scottish Paraphrases, 1751"
+  ],
+  "music": [
+   "William Jones, 1789"
+  ]
+ },
+ "443": {
+  "words": [
+   "Joseph Humphreys, 1743",
+   "Arr., and st. 2, line %, alt."
+  ],
+  "music": [
+   "H. A. César Malan, 1834"
+  ]
+ },
+ "444": {
+  "words": [
+   "Anna L. Waring, 1850"
+  ],
+  "music": [
+   "Charles Steggall, 1826–1905"
+  ]
+ },
+ "445": {
+  "words": [
+   "From Psalm 15",
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Daniel Read, 1785"
+  ]
+ },
+ "446": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Hymns and Sacred Poems, Dublin, 1749"
+  ]
+ },
+ "447": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "Lowell Mason, 1832"
+  ]
+ },
+ "448": {
+  "words": [
+   "The Pralter, 1912"
+  ],
+  "music": [
+   "Arr. by Lowell Mason, 1822"
+  ]
+ },
+ "449": {
+  "words": [
+   "Matthias Loy, 1863"
+  ],
+  "music": []
+ },
+ "450": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "James McGranahan, 1840–1907"
+  ]
+ },
+ "451": {
+  "words": [
+   "The Palter, 1912"
+  ],
+  "music": [
+   "Joseph P. Holbrook, 1822–1888"
+  ]
+ },
+ "452": {
+  "words": [
+   "Godfrey Thring, 1862; text of 1882"
+  ],
+  "music": [
+   "Frances R. Havergal, 1871"
+  ]
+ },
+ "453": {
+  "words": [
+   "Samuel Trevor Francis, 1834–1925"
+  ],
+  "music": [
+   "Thomas John Williams, 1890"
+  ]
+ },
+ "454": {
+  "words": [
+   "Ray Palmer, 1830"
+  ],
+  "music": [
+   "Lowell Mason, 1832"
+  ]
+ },
+ "455": {
+  "words": [
+   "George P. Morris, 1838"
+  ],
+  "music": [
+   "John B. Dykes, 1875"
+  ]
+ },
+ "456": {
+  "words": [
+   "William T. Matson, 1866"
+  ],
+  "music": [
+   "St. Albans Tune Book, 1875"
+  ]
+ },
+ "457": {
+  "words": [
+   "Thomas Haweis, 1791; alt. in Thomas Cotterill's",
+   "Selection, 1819; st. 5, lines 1,2 further alt."
+  ],
+  "music": [
+   "Hugh Wilson, c. 1800",
+   "har. by Robert A. Smith, 1825"
+  ]
+ },
+ "458": {
+  "words": [
+   "Charles Wesley, 1740"
+  ],
+  "music": []
+ },
+ "460": {
+  "words": [],
+  "music": [
+   "George F. LeJeune, 1887"
+  ]
+ },
+ "461": {
+  "words": [
+   "Martin Luther, 1523; tr., cento"
+  ],
+  "music": [
+   "Geistliche Lieder, Leipzig, 1539",
+   "Arr. Felix Mendelssohn Bartholdy, 1809–1847"
+  ]
+ },
+ "462": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "William Owen, 1814–1893"
+  ]
+ },
+ "463": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Charles H. Purday, 1799–1885"
+  ]
+ },
+ "464": {
+  "words": [
+   "John S.B. Monsell, 1863"
+  ],
+  "music": [
+   "John S.B. Monsell, 1863"
+  ]
+ },
+ "466": {
+  "words": [
+   "Eliza F. Morris, 1857"
+  ],
+  "music": [
+   "Samuel S. Wesley, 1810–1876"
+  ]
+ },
+ "467": {
+  "words": [
+   "Samuel J. Stone, 1866; text of 1868"
+  ],
+  "music": [
+   "James Langran, 1862"
+  ]
+ },
+ "468": {
+  "words": [
+   "Thomas Hughes, 1859"
+  ],
+  "music": [
+   "Arthur Cottman, 1872"
+  ]
+ },
+ "469": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "William Henry Havergal, 1793–1870"
+  ]
+ },
+ "470": {
+  "words": [
+   "Ascribed to Johann Michael Altenburg, 1584–1640",
+   "Tr. by Catherine Winkworth, 1855"
+  ],
+  "music": [
+   "Edward Patrick Crawford, 1846–1912"
+  ]
+ },
+ "471": {
+  "words": [
+   "Charlotte Elliott, 1839"
+  ],
+  "music": [
+   "William H. Monk, 1868"
+  ]
+ },
+ "472": {
+  "words": [
+   "James J. Cummins, 1839"
+  ],
+  "music": [
+   "Arr. from a Gregorian chant for the",
+   "Bristol Tune Book, 1876"
+  ]
+ },
+ "473": {
+  "words": [
+   "Philip Pusey, 1840; based on",
+   "Matthäus A. von Löwenstern, 1644"
+  ],
+  "music": [
+   "Sir Joseph Barnby, 1868"
+  ]
+ },
+ "474": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Johann Hermann Schein, 1628"
+  ]
+ },
+ "475": {
+  "words": [
+   "James Montgomery, 1834"
+  ],
+  "music": [
+   "Spencer Lane, 1879"
+  ]
+ },
+ "476": {
+  "words": [
+   "Catherine Winkworth, 1863, alt."
+  ],
+  "music": [
+   "Hundert Arien, Dresden, 1694"
+  ]
+ },
+ "477": {
+  "words": [
+   "George Duffield, 1858"
+  ],
+  "music": [
+   "George J. Webb, 1837"
+  ]
+ },
+ "478": {
+  "words": [
+   "Isaac Watts, 1707"
+  ],
+  "music": [
+   "J. Baptiste Calkin, 1872"
+  ]
+ },
+ "479": {
+  "words": [
+   "First 10 lines, Henry K. White, 1806, alt.",
+   "the remainder, Frances S. Colquhoun, 1827"
+  ],
+  "music": [
+   "Henry J. Gauntlett, 1852"
+  ]
+ },
+ "480": {
+  "words": [
+   "Philip Doddridge, 1755"
+  ],
+  "music": [
+   "George Frederick Handel, 1728"
+  ]
+ },
+ "481": {
+  "words": [
+   "Isaac Watts, 1724"
+  ],
+  "music": [
+   "Arr. from John Chetham's Book of Psalmody, 1718"
+  ]
+ },
+ "482": {
+  "words": [
+   "Charles Wesley, 1749"
+  ],
+  "music": [
+   "William P. Merrill, 1895"
+  ]
+ },
+ "483": {
+  "words": [
+   "Tr. from an unknown Greek source",
+   "by John Mason Neale, 1862;",
+   "alt. in The Parish Hymn Book, 1863"
+  ],
+  "music": [
+   "John B. Dykes, 1868"
+  ]
+ },
+ "484": {
+  "words": [
+   "John S. B. Monsell, 1863"
+  ],
+  "music": [
+   "Arr. from the Kyrie in the Twelfth Mass,"
+  ]
+ },
+ "485": {
+  "words": [
+   "Anon. in Breviary of Châlons sur Marne, 1736",
+   "Tr. by Isaac Williams, 1839; recast in",
+   "The Hymnary, 1872"
+  ],
+  "music": [
+   "Alt. from Johann R. Ahle, 1664"
+  ]
+ },
+ "486": {
+  "words": [
+   "Frances M. Owen, c. 1872"
+  ],
+  "music": [
+   "John H. Gower, 1895"
+  ]
+ },
+ "487": {
+  "words": [
+   "Frederick W. Faber, 1849"
+  ],
+  "music": [
+   "Henri F. Hemy, 1864",
+   "alt. by James G. Walton, 1870"
+  ]
+ },
+ "488": {
+  "words": [
+   "Ernest W. Shurtleff, 1888"
+  ],
+  "music": [
+   "Henry Smart, 1836"
+  ]
+ },
+ "489": {
+  "words": [
+   "Reginald Heber, 1827"
+  ],
+  "music": [
+   "Henry S. Cutler, 1872"
+  ]
+ },
+ "490": {
+  "words": [
+   "Sabine Baring Gould, 1865"
+  ],
+  "music": [
+   "Sir Arthur S. Sullivan, 1871"
+  ]
+ },
+ "491": {
+  "words": [
+   "Cecil Frances Alexander, 1852"
+  ],
+  "music": [
+   "William H. Jude, 1887"
+  ]
+ },
+ "492": {
+  "words": [
+   "Frances R. Havergal, 1874"
+  ],
+  "music": [
+   "John B. Dykes, 1862"
+  ]
+ },
+ "493": {
+  "words": [
+   "Frances R. Havergal, 1877"
+  ],
+  "music": [
+   "German melody arr. by Sir John Goss, 1871"
+  ]
+ },
+ "494": {
+  "words": [
+   "Frances R. Havergal, 1865"
+  ],
+  "music": [
+   "Adapted from Dimitri Bortnianski, 1752–1825"
+  ]
+ },
+ "495": {
+  "words": [
+   "Horatius Bonar, 1866"
+  ],
+  "music": [
+   "William Schulthes, 1871"
+  ]
+ },
+ "496": {
+  "words": [
+   "Horatius Bonar, 1843"
+  ],
+  "music": [
+   "William Boyd, 1868"
+  ]
+ },
+ "497": {
+  "words": [
+   "Edward Hopper, 1871"
+  ],
+  "music": [
+   "John E. Gould, 1871."
+  ]
+ },
+ "498": {
+  "words": [
+   "Philip Doddridge, 1737",
+   "John Logan, 1781",
+   "St.5 added in Scottish Paraphrases, 1781"
+  ],
+  "music": [
+   "Albert L. Peace, 1885"
+  ]
+ },
+ "499": {
+  "words": [
+   "John Cennick, 1742"
+  ],
+  "music": [
+   "Arr. from Ignaz J. Pleyel, 1790"
+  ]
+ },
+ "500": {
+  "words": [
+   "Joseph H. Gilmore, 1862"
+  ],
+  "music": [
+   "William B. Bradbury, 1864"
+  ]
+ },
+ "501": {
+  "words": [
+   "William Williams (Welsh), 1745",
+   "St. 2 3 tr. by William Williams, c. 1772"
+  ],
+  "music": [
+   "John Hughes, 1907"
+  ]
+ },
+ "502": {
+  "words": [
+   "Edward H. Plumptre, 1865"
+  ],
+  "music": [
+   "Arthur H. Messiter, 1885"
+  ]
+ },
+ "503": {
+  "words": [
+   "Horatius Bonar, 1866"
+  ],
+  "music": [
+   "Sir Arthur S. Sullivan, 1874"
+  ]
+ },
+ "504": {
+  "words": [
+   "Count Nikolaus Ludwig von Zinzendorf, 1721",
+   "Cento by Christian Gregor, 1778",
+   "Tr. by Jane Borthwick, 1854, alt."
+  ],
+  "music": [
+   "Adam Drese, 1697"
+  ]
+ },
+ "505": {
+  "words": [
+   "Fanny J. Crosby, 1820–1915"
+  ],
+  "music": [
+   "Robert Lowry, 1826–1899"
+  ]
+ },
+ "506": {
+  "words": [
+   "Paul Gerhardt, 1653, cento",
+   "Tr., composite, based on John Kelly, 1867"
+  ],
+  "music": [
+   "Johann G. Ebeling, 1666"
+  ]
+ },
+ "507": {
+  "words": [
+   "Charles W. Everest, 1833"
+  ],
+  "music": [
+   "Henry Raker, 1862"
+  ]
+ },
+ "508": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": []
+ },
+ "509": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Arr. by Edward Miller, 1790"
+  ]
+ },
+ "510": {
+  "words": [
+   "The Psulter, 1912"
+  ],
+  "music": [
+   "Edward J. Hopkins, 1869"
+  ]
+ },
+ "512": {
+  "words": [],
+  "music": [
+   "Louis Bourgeois, 1551"
+  ]
+ },
+ "513": {
+  "words": [
+   "Tr. by John Mason Neale, 1862"
+  ],
+  "music": [
+   "Alfred R. Allen, 1911"
+  ]
+ },
+ "514": {
+  "words": [
+   "From PSALM",
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Louis Bourgeois, 1551"
+  ]
+ },
+ "515": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "John B. Herbert, 1852–1927"
+  ]
+ },
+ "516": {
+  "words": [
+   "John Morison, 1781"
+  ],
+  "music": [
+   "Sir Joseph Barnby, 1881"
+  ]
+ },
+ "517": {
+  "words": [
+   "Jane Crewdson, 1809–1863"
+  ],
+  "music": [
+   "Sir Joseph Barnby, 1861"
+  ]
+ },
+ "518": {
+  "words": [
+   "St. 1–2, Thomas Moore, 1816, alt.",
+   "St. 3, Thomas Hastings, 1832"
+  ],
+  "music": [
+   "Arr. from Samuel Webbe, 1792"
+  ]
+ },
+ "519": {
+  "words": [
+   "Thomas T. Lynch, 1850"
+  ],
+  "music": [
+   "W. Gawler's Hymns and Psalms, 1789"
+  ]
+ },
+ "520": {
+  "words": [
+   "William Cowper, 1779"
+  ],
+  "music": [
+   "John Hullah, 1867"
+  ]
+ },
+ "521": {
+  "words": [
+   "Katherine Hankey, 1866;"
+  ],
+  "music": [
+   "William H. Doane, 1869"
+  ]
+ },
+ "522": {
+  "words": [
+   "Tate and Brady's New Version, 1696, 1698"
+  ],
+  "music": [
+   "Lowell Mason, 1832"
+  ]
+ },
+ "523": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Sir Joseph Barnby, 1838–1896"
+  ]
+ },
+ "524": {
+  "words": [
+   "Thomas Sternhold, 1561"
+  ],
+  "music": [
+   "Jeremiah Clark, 1670–1707"
+  ]
+ },
+ "525": {
+  "words": [
+   "Count Nikolaus Ludwig von Zinzendorf, 1721",
+   "Tr. by John Wesley, 1738; st. 3, line 4, alt."
+  ],
+  "music": [
+   "John E. Gould, 1849"
+  ]
+ },
+ "526": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Württemberg Gesangbuch,1784"
+  ]
+ },
+ "527": {
+  "words": [
+   "Elizabeth Codner, 1860"
+  ],
+  "music": [
+   "John Roberts, 1822–1877"
+  ]
+ },
+ "528": {
+  "words": [
+   "Hugh Stowell, 1828, 1831"
+  ],
+  "music": [
+   "Thomas Hastings, 1842",
+   "Harmonized by Rhys Thomas, 1916"
+  ]
+ },
+ "529": {
+  "words": [
+   "Charlotte Elliott, 1836"
+  ],
+  "music": [
+   "James R. Murray, 1841–1905"
+  ]
+ },
+ "530": {
+  "words": [
+   "John Newton, 1779"
+  ],
+  "music": [
+   "Jonathan C. Woodman, 1844"
+  ]
+ },
+ "531": {
+  "words": [
+   "John Newton, 1779"
+  ],
+  "music": [
+   "H. A. Cesar Malan, 1827"
+  ]
+ },
+ "532": {
+  "words": [],
+  "music": [
+   "William H. Callcott, 1867;",
+   "the last two lines from Mendelssohn, 1846"
+  ]
+ },
+ "533": {
+  "words": [],
+  "music": [
+   "C. C. Converse, 1868"
+  ]
+ },
+ "534": {
+  "words": [
+   "William W. Walford, c. 1842"
+  ],
+  "music": [
+   "William B. Bradbury, 1859"
+  ]
+ },
+ "535": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Dimitri Bortniansky, 1752–1825"
+  ]
+ },
+ "536": {
+  "words": [
+   "Frances R. Havergal, 1858",
+   "Recast in Church Hymns, 1871"
+  ],
+  "music": [
+   "John H. Gower, 1895"
+  ]
+ },
+ "537": {
+  "words": [
+   "Isaac Watts, 1719"
+  ],
+  "music": [
+   "Lowell Mason, 1832"
+  ]
+ },
+ "538": {
+  "words": [
+   "S. Dryden Phelps, 1862; alt."
+  ],
+  "music": []
+ },
+ "539": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Traditional Welsh melody"
+  ]
+ },
+ "540": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Henry J. E. Holmes, 1875"
+  ]
+ },
+ "541": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Arthur H. Mann, 1883"
+  ]
+ },
+ "542": {
+  "words": [
+   "Tr. by",
+   "Edward Caswall, 1849"
+  ],
+  "music": [
+   "John B. Dykes, 1866"
+  ]
+ },
+ "543": {
+  "words": [
+   "John Ryland, 1777"
+  ],
+  "music": [
+   "Arr. from William Gardiner, 1812"
+  ]
+ },
+ "544": {
+  "words": [
+   "John Newton, 1779"
+  ],
+  "music": [
+   "Alexander R. Reinagle, 1836"
+  ]
+ },
+ "545": {
+  "words": [
+   "Ray Palmer, 1858"
+  ],
+  "music": [
+   "James Walch, 1860"
+  ]
+ },
+ "546": {
+  "words": [
+   "James G. Deck, 1842"
+  ],
+  "music": [
+   "J. D. Müller's Choral Buch, 1754;",
+   "arr. by William H. Havergal, 1860"
+  ]
+ },
+ "547": {
+  "words": [
+   "William R. Featherstone, 1864"
+  ],
+  "music": [
+   "Adoniram J. Gordon, 1894"
+  ]
+ },
+ "548": {
+  "words": [
+   "Elizabeth Payson Prentiss, 1869"
+  ],
+  "music": [
+   "William H. Doane, 1868"
+  ]
+ },
+ "549": {
+  "words": [
+   "Arr. and tr. by Ray Palmer, 1858"
+  ],
+  "music": [
+   "Henry Baker, 1862"
+  ]
+ },
+ "550": {
+  "words": [
+   "Johann Franck, 1655",
+   "Tr. by Catherine Winkworth, 1863"
+  ],
+  "music": [
+   "Ludvig M. Lindeman, 1812–1887"
+  ]
+ },
+ "551": {
+  "words": [
+   "William O. Cushing, 1823–1903"
+  ],
+  "music": [
+   "Ira D. Sankey, 1840–1908"
+  ]
+ },
+ "552": {
+  "words": [
+   "John E. Bode, 1868"
+  ],
+  "music": [
+   "Arthur H. Mann, 1883"
+  ]
+ },
+ "553": {
+  "words": [
+   "Thomas Raffles, 1833"
+  ],
+  "music": [
+   "Henry Hiles, 1867"
+  ]
+ },
+ "556": {
+  "words": [
+   "James Montgomery, 1822"
+  ],
+  "music": [
+   "Geoffrey C.E. Ryley, 1866–1947"
+  ]
+ },
+ "557": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Day's Psulter, 1562"
+  ]
+ },
+ "558": {
+  "words": [
+   "St. 1, Joachim Magdeburg, 1572; st. 2 3, anon., 1597",
+   "Tr. by Benjamin H. Kennedy, 1863; alt. by",
+   "W. Walsham How, 1864"
+  ],
+  "music": [
+   "Sir Arthur S. Sullivan, 1876"
+  ]
+ },
+ "559": {
+  "words": [
+   "Anon. in Rowland Hill's Psalms and Hymns, 1783"
+  ],
+  "music": [
+   "Arr. from Louis M. Gottschalk, 1867"
+  ]
+ },
+ "560": {
+  "words": [
+   "Paul Gerhardt, 1656",
+   "Tr. by John Wesley, 1739"
+  ],
+  "music": [
+   "Henry J. Gauntlett, 1848"
+  ]
+ },
+ "561": {
+  "words": [
+   "Philip Doddridge, 1755"
+  ],
+  "music": [
+   "Arr. from Hans G. Nägeli by Lowell Mason, 1845"
+  ]
+ },
+ "562": {
+  "words": [
+   "Anne Steele, 1760; alt. by",
+   "Augustus M. Toplady, 1776"
+  ],
+  "music": [
+   "Arr. from Hans G. Nägeli by Lowell Mason, 1836"
+  ]
+ },
+ "563": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Lowell Mason, 1839"
+  ]
+ },
+ "564": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Uzziah C. Burnap, 1895"
+  ]
+ },
+ "565": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Sir Joseph Barnby, 1838–1896"
+  ]
+ },
+ "566": {
+  "words": [
+   "From",
+   "James Montgomery, 1822"
+  ],
+  "music": [
+   "François H. Barthélémon, 1741–1808"
+  ]
+ },
+ "567": {
+  "words": [
+   "Georg Neumark, 1641",
+   "Tr. by Catherine Winkworth, 1855, 1863"
+  ],
+  "music": [
+   "Georg Neumark, 1657"
+  ]
+ },
+ "568": {
+  "words": [
+   "James Montgomery, 1822"
+  ],
+  "music": [
+   "Arr. from Melchior Vulpius, 1609"
+  ]
+ },
+ "569": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "John H. Gower, 1890"
+  ]
+ },
+ "570": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Ethelbert W. Bullinger, 1874"
+  ]
+ },
+ "571": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Wilson's Selection of Psalm Tunes, 1825"
+  ]
+ },
+ "572": {
+  "words": [
+   "Benjamin Schmolck, c. 1704",
+   "Tr. by Jane Borthwick, 1854"
+  ],
+  "music": [
+   "Carl Maria von Weber, 1820",
+   "Arr. by Joseph P. Holbrook, 1862"
+  ]
+ },
+ "573": {
+  "words": [
+   "Horatius Bonar, 1857"
+  ],
+  "music": [
+   "Frederick C. Maker, 1881"
+  ]
+ },
+ "574": {
+  "words": [
+   "Adelaide A. Pollard, 1902"
+  ],
+  "music": [
+   "George C. Stebbins, 1907"
+  ]
+ },
+ "575": {
+  "words": [
+   "Charlotte Elliott, 1834"
+  ],
+  "music": [
+   "John B. Dykes, 1823–1876"
+  ]
+ },
+ "577": {
+  "words": [
+   "William F. Lloyd, 1824"
+  ],
+  "music": [
+   "Arr. from St. Albans Tune Book, 1865"
+  ]
+ },
+ "578": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Arr. from a Gregorian chant by Lowell Mason, 1824"
+  ]
+ },
+ "579": {
+  "words": [
+   "Katharina von Schlegel, b. 1697",
+   "Tr. by Jane Borthwick, 1855"
+  ],
+  "music": [
+   "William H. Monk, 1875"
+  ]
+ },
+ "580": {
+  "words": [
+   "Horatio G. Spafford, 1828–1888"
+  ],
+  "music": [
+   "Philip P. Bliss, 1876"
+  ]
+ },
+ "581": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "George William Martin, 1862",
+   "Har. by Sir Arthur S. Sullivan, 1874"
+  ]
+ },
+ "582": {
+  "words": [
+   "Edward Mote, c. 1834; st.1, arr."
+  ],
+  "music": [
+   "Dimitri Bortniansky, 1752–1825"
+  ]
+ },
+ "583": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Arr. from Carl Maria von Weber, 1826"
+  ]
+ },
+ "584": {
+  "words": [
+   "Christian L. Scheidt, 1742, cento",
+   "Tr. by H. Breuckner"
+  ],
+  "music": [
+   "Georg Neumark, 1657"
+  ]
+ },
+ "585": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "William Tans'ur, 1735"
+  ]
+ },
+ "587": {
+  "words": [
+   "Frances R. Havergal, 1878"
+  ],
+  "music": [
+   "James Mountain, 1844–1983"
+  ]
+ },
+ "588": {
+  "words": [
+   "Isaac Watts, 1707; st. 2, line 2, alt."
+  ],
+  "music": [
+   "Aaron Williams, 1763"
+  ]
+ },
+ "589": {
+  "words": [
+   "Philip Doddridge, 1702–1751"
+  ],
+  "music": [
+   "Thomas B. Southgate, 1855"
+  ]
+ },
+ "590": {
+  "words": [
+   "Edward H. Bickersteth, 1875"
+  ],
+  "music": [
+   "Charles J. Vincent, 1876"
+  ]
+ },
+ "592": {
+  "words": [
+   "John Mason, 1688; alt."
+  ],
+  "music": [
+   "Charles H. Purday, 1799–1885"
+  ]
+ },
+ "593": {
+  "words": [
+   "Henry F. Lyte, 1824"
+  ],
+  "music": [
+   "Henry Smart, 1867"
+  ]
+ },
+ "594": {
+  "words": [
+   "George Matheson, 1882"
+  ],
+  "music": [
+   "Albert L. Peace, 1885"
+  ]
+ },
+ "595": {
+  "words": [
+   "Augustus M. Toplady, 1772"
+  ],
+  "music": [
+   "William H. Monk, 1861"
+  ]
+ },
+ "596": {
+  "words": [
+   "Tr. by J. D. Lang, 1826"
+  ],
+  "music": [
+   "Johann Crüger, 1653"
+  ]
+ },
+ "597": {
+  "words": [
+   "597 THE RESURRECTION AND THE LIFE EVERLASTING",
+   "Isaac Watts, 1707"
+  ],
+  "music": [
+   "John H. Gower, 1890"
+  ]
+ },
+ "598": {
+  "words": [
+   "Francis M. Knollis, 1859, alt."
+  ],
+  "music": [
+   "Robert Jackson, 1894"
+  ]
+ },
+ "599": {
+  "words": [
+   "Anne R. Cousin, 1857,",
+   "based upon Samuel Rutherford, 1600–1661"
+  ],
+  "music": [
+   "Arr. from Chrétien Urhan, 1834,",
+   "by Edward F. Rimbault, 1867"
+  ]
+ },
+ "600": {
+  "words": [
+   "Robert Murray McCheyne, 1837"
+  ],
+  "music": [
+   "Sir Arthur S. Sullivan, 1867"
+  ]
+ },
+ "601": {
+  "words": [
+   "Isaac Watts, 1707",
+   "Scottish Paraphrases, 1751"
+  ],
+  "music": [
+   "Adapted from Thomas Clark, 1775–1859"
+  ]
+ },
+ "602": {
+  "words": [
+   "Heinrich T. Schenk, 1719",
+   "Tr. by Frances E. Cox, 1841; text of 1864"
+  ],
+  "music": [
+   "Darmstadt Gesangbuch, 1698"
+  ]
+ },
+ "603": {
+  "words": [
+   "\"F. B. P.\" in MS. of 16th or 17th century",
+   "St. 1, line 1 from W. Prid, 1585",
+   "Alt. by David Dickson, 1583–1663"
+  ],
+  "music": [
+   "Samuel A. Ward, 1882"
+  ]
+ },
+ "604": {
+  "words": [
+   "Tr. by John Mason Neale, 1851; alt."
+  ],
+  "music": [
+   "Alexander Ewing, 1853"
+  ]
+ },
+ "605": {
+  "words": [
+   "Thomas R. Taylor, 1836"
+  ],
+  "music": [
+   "Sir Arthur S. Sullivan, 1872"
+  ]
+ },
+ "606": {
+  "words": [
+   "Scottish Paraphrases, 1781"
+  ],
+  "music": [
+   "Gottfried W. Fink, 1842"
+  ]
+ },
+ "607": {
+  "words": [
+   "Christopher Wordsworth, 1862"
+  ],
+  "music": [
+   "John B. Dykes, 1871"
+  ]
+ },
+ "608": {
+  "words": [
+   "Fanny J. Crosby, 1870"
+  ],
+  "music": [
+   "William H. Doane, 1870"
+  ]
+ },
+ "609": {
+  "words": [
+   "Horatius Bonar, 1844"
+  ],
+  "music": [
+   "George William Martin, 1862",
+   "Har. by Sir Arthur S. Sullivan, 1874"
+  ]
+ },
+ "610": {
+  "words": [
+   "James D. Burns, 1861"
+  ],
+  "music": [
+   "Henry Smart, 1867"
+  ]
+ },
+ "611": {
+  "words": [
+   "Henry Downton, 1841"
+  ],
+  "music": [
+   "Arthur H. Brown, 1876"
+  ]
+ },
+ "612": {
+  "words": [
+   "Philip Doddridge, 1755"
+  ],
+  "music": [
+   "William Knapp, 1738"
+  ]
+ },
+ "613": {
+  "words": [
+   "John Newton, 1774"
+  ],
+  "music": [
+   "Arr. from Samuel Webbe, 1782"
+  ]
+ },
+ "614": {
+  "words": [
+   "Matthias Claudius, 1782",
+   "Tr. by Jane M. Campbell, 1861"
+  ],
+  "music": [
+   "Johann A. P. Schulz, 1800"
+  ]
+ },
+ "615": {
+  "words": [
+   "Henry Alford, 1844, text of 1867"
+  ],
+  "music": []
+ },
+ "616": {
+  "words": [
+   "Daniel C. Roberts, 1876"
+  ],
+  "music": [
+   "George William Warren, 1892"
+  ]
+ },
+ "617": {
+  "words": [
+   "Arr. from Henry F. Chorley, 1842",
+   "and John Ellerton, 1870"
+  ],
+  "music": [
+   "Alexis Lwoff, 1838"
+  ]
+ },
+ "618": {
+  "words": [
+   "William Walsham How, 1871"
+  ],
+  "music": [
+   "Congregational Church Music, 1853"
+  ]
+ },
+ "619": {
+  "words": [
+   "The Pralter, 1912"
+  ],
+  "music": [
+   "Musikalisches Handbuch, Hamburg, 1690"
+  ]
+ },
+ "620": {
+  "words": [
+   "Henry Scott Holland, 1902"
+  ],
+  "music": []
+ },
+ "621": {
+  "words": [
+   "John H. Gurney, 1838"
+  ],
+  "music": [
+   "Ascribed to Williaa Croft; Supplement to the New Version, 1708"
+  ]
+ },
+ "622": {
+  "words": [
+   "Sir Henry W. Baker, 1861"
+  ],
+  "music": [
+   "Henry Baker, 1862"
+  ]
+ },
+ "623": {
+  "words": [
+   "Henry Harbaugh, 1860, cento, alt"
+  ],
+  "music": [
+   "Jakob Hintze, 1678;",
+   "Har. by Johann Sebastian Bach, 1685–1750"
+  ]
+ },
+ "624": {
+  "words": [
+   "Carl J. P. Spitta, 1833",
+   "Tr., by Sarah B. Findlater, 1858; alt."
+  ],
+  "music": [
+   "Edward, Lord Crofton, 1893"
+  ]
+ },
+ "625": {
+  "words": [
+   "Dorothy F. Gurney, 1883"
+  ],
+  "music": [
+   "Sir Joseph Barnby, 1889"
+  ]
+ },
+ "626": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "William H. Jude, 1887"
+  ]
+ },
+ "627": {
+  "words": [
+   "Henry Ware, Jr., 1794–1843"
+  ],
+  "music": [
+   "Lowell Mason, 1832"
+  ]
+ },
+ "628": {
+  "words": [
+   "John Ellerton, 1876"
+  ],
+  "music": [
+   "J. Baptiste Calkin, 1887"
+  ]
+ },
+ "629": {
+  "words": [
+   "William Whiting, 1860; text of 1869"
+  ],
+  "music": [
+   "John B. Dykes, 1861"
+  ]
+ },
+ "630": {
+  "words": [
+   "Isabel Stevenson, 1889"
+  ],
+  "music": [
+   "Ebenezer Prout, 1835–1909"
+  ]
+ },
+ "631": {
+  "words": [
+   "John Ellerton, 1881"
+  ],
+  "music": [
+   "Arr. from a Jewish melody"
+  ]
+ },
+ "632": {
+  "words": [
+   "Jeremiah E. Rankin, 1828–1904"
+  ],
+  "music": [
+   "William G. Tomer, 1833–1896"
+  ]
+ },
+ "633": {
+  "words": [
+   "Anna B. Warner, 1859"
+  ],
+  "music": [
+   "William B. Bradbury, 1861"
+  ]
+ },
+ "635": {
+  "words": [
+   "Maria Straub, 1838–1898"
+  ],
+  "music": [
+   "S. W. Straub, 1842–1899"
+  ]
+ },
+ "636": {
+  "words": [
+   "Cecil Frances Alexander, 1823–1895, alt."
+  ],
+  "music": [
+   "Adapted from a Danish folk song"
+  ]
+ },
+ "637": {
+  "words": [
+   "Sarah Betts Rhodes, 1870"
+  ],
+  "music": [
+   "Hermann von Müller, b. 1859"
+  ]
+ },
+ "638": {
+  "words": [
+   "William H. Parker, 1845–1929"
+  ],
+  "music": [
+   "J. Frederick Swift, 1879"
+  ]
+ },
+ "639": {
+  "words": [
+   "Cecil Frances Alexander, 1848"
+  ],
+  "music": [
+   "Henry J. Gauntlett, 1849"
+  ]
+ },
+ "641": {
+  "words": [
+   "Anon., c. 1884, 1892"
+  ],
+  "music": [
+   "James R. Murray, 1887"
+  ]
+ },
+ "642": {
+  "words": [
+   "Mary Lundie Duncan, 1814–1840"
+  ],
+  "music": [
+   "Charlotte A. Barnard, 1868"
+  ]
+ },
+ "643": {
+  "words": [
+   "Henrietta L. von Hayn, 1778",
+   "Tr., composite"
+  ],
+  "music": [
+   "Brüder Choral Buch, 1784"
+  ]
+ },
+ "644": {
+  "words": [
+   "Anon. in Hymns for the Young, 1832"
+  ],
+  "music": [
+   "William B. Bradbury, 1859"
+  ]
+ },
+ "646": {
+  "words": [
+   "John King, 1830"
+  ],
+  "music": [
+   "Berthold Tours, 1872"
+  ]
+ },
+ "647": {
+  "words": [
+   "Ascribed to Emily Sullivan Oakey, 1829–1883"
+  ],
+  "music": [
+   "Philip P. Bliss, 1838–1876"
+  ]
+ },
+ "648": {
+  "words": [
+   "Anne H. Shepherd, 1836"
+  ],
+  "music": [
+   "Henry E. Matthews, c. 1853"
+  ]
+ },
+ "650": {
+  "words": [
+   "Jemima T. Luke, 1841"
+  ],
+  "music": [
+   "Arr. by William B. Bradbury, 1859"
+  ]
+ },
+ "651": {
+  "words": [
+   "William O. Cushing, 1828–1903"
+  ],
+  "music": [
+   "George Frederick Root, 1820–1895"
+  ]
+ },
+ "652": {
+  "words": [
+   "Anon., c. 1858"
+  ],
+  "music": [
+   "William B. Bradbury, 1861"
+  ]
+ },
+ "653": {
+  "words": [
+   "Susan Warner, 1819–1885"
+  ],
+  "music": [
+   "Edwin O. Excell, 1851–1921"
+  ]
+ },
+ "654": {
+  "words": [
+   "Jane D. Leeson, 1842"
+  ],
+  "music": [
+   "Arr. from Georg C. Strattner by J. A. Freylinghausen, 1705"
+  ]
+ },
+ "655": {
+  "words": [
+   "James D. Burns, 1857"
+  ],
+  "music": [
+   "Sir Arthur S. Sullivan, 1874"
+  ]
+ },
+ "656": {
+  "words": [
+   "The Psalter, 1912"
+  ],
+  "music": []
+ },
+ "657": {
+  "words": [],
+  "music": [
+   "George Frederick Root, 1820–1895"
+  ]
+ },
+ "658": {
+  "words": [
+   "Horatio R. Palmer, 1868"
+  ],
+  "music": []
+ },
+ "659": {
+  "words": [
+   "Rebecca J. Weston, 1885"
+  ],
+  "music": [
+   "Daniel Batchellor, 1885",
+   "Arr. by E. R. B., 1904"
+  ]
+ },
+ "660": {
+  "words": [
+   "Philip P. Bliss, 1873"
+  ],
+  "music": [
+   "Philip P. Bliss, 1873"
+  ]
+ },
+ "661": {
+  "words": [
+   "Harriet Burn McKeever, 1847"
+  ],
+  "music": [
+   "Friedrich Silcher, 1789–1860",
+   "Arr. by Wilhelm Tschirsch, 1818–1892"
+  ]
+ },
+ "662": {
+  "words": [
+   "Mary Anne S. Deck, 1818–1902"
+  ],
+  "music": [
+   "James S. Tyler, 1876"
+  ]
+ },
+ "663": {
+  "words": [
+   "James Montgomery, 1822"
+  ],
+  "music": [
+   "Thomas Koschat, 1862"
+  ]
+ },
+ "664": {
+  "words": [
+   "Will L. Thompson, 1847–1909"
+  ],
+  "music": [
+   "Will L. Thompson,1847–1909"
+  ]
+ },
+ "666": {
+  "words": [
+   "Sabine Baring Gould, 1865"
+  ],
+  "music": [
+   "Sir Joseph Barnby, 1868"
+  ]
+ },
+ "667": {
+  "words": [
+   "Fanny J. Crosby, 1875"
+  ],
+  "music": []
+ },
+ "669": {
+  "words": [
+   "Robert Walmsley, 1831–1905"
+  ],
+  "music": [
+   "Adam Watson, 1845–1912"
+  ]
+ },
+ "670": {
+  "words": [],
+  "music": [
+   "James McGranahan, 1840–1907"
+  ]
+ },
+ "671": {
+  "words": [
+   "Adapted by E.O. Sellers, 1908"
+  ],
+  "music": [
+   "E. O. Sellers, 1908"
+  ]
+ },
+ "672": {
+  "words": [],
+  "music": [
+   "Charles H. Gabriel, 1856–1932"
+  ]
+ },
+ "675": {
+  "words": [
+   "Fanny J. Crosby, 1820–1915"
+  ],
+  "music": [
+   "William J. Kirkpatrick, 1838–1921"
+  ]
+ },
+ "676": {
+  "words": [
+   "Eliza E. Hewitt, 1851–1920"
+  ],
+  "music": [
+   "John R. Sweney, 1837–1899"
+  ]
+ },
+ "677": {
+  "words": [
+   "Robert Lowry, 1876"
+  ],
+  "music": [
+   "Robert Lowry, 1876"
+  ]
+ },
+ "678": {
+  "words": [
+   "From PSALM",
+   "The Psalter, 1912"
+  ],
+  "music": [
+   "Sir Arthur S. Sullivan, 1871"
+  ]
+ },
+ "679": {
+  "words": [
+   "Philip P. Bliss, 1875"
+  ],
+  "music": [
+   "Philip P. Bliss, 1875"
+  ]
+ },
+ "680": {
+  "words": [
+   "Jessie H. Brown, 1861–1921, and Mrs. C. M. Alexander"
+  ],
+  "music": [
+   "Daniel B. Towner, 1850–1919"
+  ]
+ },
+ "681": {
+  "words": [
+   "Philip P. Bliss, 1878"
+  ],
+  "music": [
+   "James McGranahan, 1840–1907"
+  ]
+ },
+ "682": {
+  "words": [],
+  "music": [
+   "Ira D. Sankey, 1840–1908"
+  ]
+ },
+ "684": {
+  "words": [],
+  "music": [
+   "William A. Ogden, 1841–1897"
+  ]
+ },
+ "685": {
+  "words": [
+   "Fanny J. Crosby, 1820–1915"
+  ],
+  "music": [
+   "John R. Sweney, 1837–1899"
+  ]
+ },
+ "686": {
+  "words": [
+   "William F. Sherwin, 1869"
+  ],
+  "music": [
+   "William F. Sherwin, 1869"
+  ]
+ },
+ "688": {
+  "words": [
+   "Horatius Bonar, 1844"
+  ],
+  "music": [
+   "Arr. from Emmelar"
+  ]
+ },
+ "689": {
+  "words": [
+   "Wilbur Chapman, 1859–1918"
+  ],
+  "music": [
+   "Charles H. Marsh, 1889"
+  ]
+ },
+ "690": {
+  "words": [
+   "Elvina M. Hall, 1865"
+  ],
+  "music": [
+   "John T. Grape, b. 1833"
+  ]
+ },
+ "691": {
+  "words": [
+   "Daniel March, 1868"
+  ],
+  "music": [
+   "Arr. 1831 from Wolfgang Amadeus Mozart, 1756–1791"
+  ]
+ },
+ "692": {
+  "words": [],
+  "music": [
+   "Charles H. Marsh, 1889"
+  ]
+ },
+ "693": {
+  "words": [
+   "George F. Root, 1820–1895"
+  ],
+  "music": [
+   "George F. Root, 1820–1895"
+  ]
+ },
+ "694": {
+  "words": [
+   "Will L. Thompson, 1847–1909"
+  ],
+  "music": [
+   "Will L. Thompson, 1847–1909"
+  ]
+ },
+ "696": {
+  "words": [
+   "Civilla D. Martin, 1905"
+  ],
+  "music": [
+   "W. Stillman Martin, 1905"
+  ]
+ },
+ "697": {
+  "words": [
+   "Fanny J. Crosby, 1883"
+  ],
+  "music": [
+   "George C. Stebbins, 1883"
+  ]
+ },
+ "699": {
+  "words": [],
+  "music": [
+   "William J. Kirkpatrick, 1838–1921"
+  ]
+ },
+ "700": {
+  "words": [
+   "ames H. Sammis, d. 1919"
+  ],
+  "music": [
+   "B. Towner, 1850–1919"
+  ]
+ },
+ "702": {
+  "words": [
+   "Haldor Lillenas, 1885"
+  ],
+  "music": [
+   "Haldor Lillenas, 1885"
+  ]
+ },
+ "703": {
+  "words": [],
+  "music": [
+   "James McGranahan, 1840–1907"
+  ]
+ },
+ "704": {
+  "words": [
+   "Fanny J. Crosby, 1869"
+  ],
+  "music": [
+   "William H. Doane, 1832–1916"
+  ]
+ },
+ "705": {
+  "words": [],
+  "music": [
+   "Daniel B. Towner, 1850–1919"
+  ]
+ },
+ "706": {
+  "words": [
+   "William D. Longstaff, 1887"
+  ],
+  "music": [
+   "George C. Stebbins, 1890"
+  ]
+ },
+ "707": {
+  "words": [
+   "Fanny J. Crosby, 1868"
+  ],
+  "music": [
+   "William H. Doane, 1870"
+  ]
+ },
+ "708": {
+  "words": [
+   "Daniel W. Whittle, 1840–1901"
+  ],
+  "music": [
+   "May Whittle Moody, b. 1870"
+  ]
+ },
+ "709": {
+  "words": [
+   "Francis H. Rawley, b. 1854"
+  ],
+  "music": [
+   "Peter P. Bilhorn, b. 1861"
+  ]
+ },
+ "710": {
+  "words": [
+   "Annie S. Hawks, 1872; refrain added by",
+   "Robert Lowry, 1872"
+  ],
+  "music": [
+   "Robert Lowry, 1872"
+  ]
+ },
+ "712": {
+  "words": [
+   "Daniel W. Whittle, 1840–1901"
+  ],
+  "music": [
+   "James McGranahan, 1840–1907"
+  ]
+ },
+ "713": {
+  "words": [
+   "Fanny J. Crosby, 1875"
+  ],
+  "music": [
+   "William H. Doane, 1832–1916"
+  ]
+ },
+ "714": {
+  "words": [
+   "Arthur T. Pierson, 1837–1911"
+  ],
+  "music": [
+   "Philip P. Bliss, 1838–1876"
+  ]
+ },
+ "715": {
+  "words": [
+   "W. T. Sleeper, c. 1840–1920"
+  ],
+  "music": [
+   "George C. Stebbins, 1846–1945"
+  ]
+ },
+ "716": {
+  "words": [
+   "Daniel W. Whittle, 1840–1901"
+  ],
+  "music": [
+   "James McGranahan, 1840–1907"
+  ]
+ },
+ "717": {
+  "words": [],
+  "music": [
+   "Daniel B. Towner, 1850–1919"
+  ]
+ },
+ "718": {
+  "words": [
+   "Elisha A. Hoffman, 1839–1929"
+  ],
+  "music": []
+ },
+ "719": {
+  "words": [
+   "Vernon J. Charlesworth",
+   "Arr. by Ira D. Sankey, 1840–1907"
+  ],
+  "music": [
+   "Ira D. Sankey, 1840–1908"
+  ]
+ },
+ "721": {
+  "words": [
+   "James M. Gray, 1851–1935"
+  ],
+  "music": [
+   "Daniel B. Towner, 1850–1919"
+  ]
+ },
+ "722": {
+  "words": [
+   "Philip P. Bliss, 1838–1876"
+  ],
+  "music": [
+   "Philip P. Bliss, 1838–1876"
+  ]
+ },
+ "723": {
+  "words": [
+   "Eliza E. Hewitt, 1851–1920"
+  ],
+  "music": [
+   "William J. Kirkpatrick, 1838–1921"
+  ]
+ },
+ "724": {
+  "words": [
+   "John H. Stockton, 1813–1877"
+  ],
+  "music": [
+   "John H. Stockton, 1813–1877"
+  ]
+ },
+ "725": {
+  "words": [
+   "Civilla D. Martin, 1868–1948"
+  ],
+  "music": [
+   "Charles H. Gabriel, 1856–1932"
+  ]
+ },
+ "728": {
+  "words": [
+   "Anna L. Coghill 1861; each st. alt"
+  ],
+  "music": [
+   "Lowell Mason, 1864"
+  ]
+ },
+ "731": {
+  "words": [
+   "Charles Wesley, 1707–1788",
+   "St. 3 alt."
+  ],
+  "music": [
+   "Thomas Campbell, Bouquet, 1825"
+  ]
+ }
+}

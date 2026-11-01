@@ -46,8 +46,9 @@ def page_map(pdf):
     for line in lines.splitlines():
         p = json.loads(line)
         for h in p['hits']:
-            # Hymn numbers are the big ones in the outer margins.
-            if h['h'] >= 0.017 and (h['x'] < 0.12 or h['x'] > 0.8):
+            # Hymn numbers are the big ones in the outer margins. A hymn's
+            # second tune, printed after its first, says nothing new here.
+            if h['h'] >= 0.017 and (h['x'] < 0.12 or h['x'] > 0.8) and not h.get('second'):
                 found.append((p['page'], 1 - h['y'] - h['h'], h['n']))
     found.sort()
     starts, last = {}, 0
@@ -56,6 +57,12 @@ def page_map(pdf):
         if last < n <= last + 6:
             starts[n] = [page, round(top, 3)]
             last = n
+    # A number the reading missed, with the hymns either side on the pages
+    # round it: that hymn has the page between to itself.
+    for n in range(2, last):
+        before, after = starts.get(n - 1), starts.get(n + 1)
+        if n not in starts and before and after and after[0] - before[0] == 2 and after[1] < 0.1:
+            starts[n] = [before[0] + 1, 0.0]
     json.dump(starts, open(path, 'w'))
     return starts
 
@@ -79,10 +86,21 @@ def crop(pdf, starts, n):
 # ---------------------------------------------------------------- the image
 
 def staves(ink):
-    """(top line, bottom line) of each five-line staff, top to bottom."""
+    """(top line, bottom line) of each five-line staff, top to bottom.
+    Staves come in pairs, treble and bass; an odd count means a line too
+    faint or skewed to read as solid, so look again less strictly."""
+    found = []
+    for solid in (0.45, 0.35, 0.25):
+        found = staves_at(ink, solid)
+        if len(found) % 2 == 0:
+            break
+    return found
+
+
+def staves_at(ink, solid):
     rows = ink.mean(axis=1)
     groups = []
-    for y in np.nonzero(rows > 0.45)[0]:
+    for y in np.nonzero(rows > solid)[0]:
         if groups and y - groups[-1][-1] <= 2:
             groups[-1].append(y)
         else:

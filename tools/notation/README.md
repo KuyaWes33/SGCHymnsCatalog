@@ -5,7 +5,7 @@ staves with soprano and alto above, tenor and bass below, so the app can
 show notes without using the book's scans.
 
 The scores are built in `build/`, which is not committed; `export.py` puts
-the checked ones in `notes/`, where the app finds them.
+them in `notes/`, where the app finds them.
 
 ## Setting up
 
@@ -84,13 +84,26 @@ reading missed is split by dictionary and fitted between its neighbours.
 What it reads goes to `build/notation/lyrics/`, and `build.py` uses it
 wherever it is there.
 
-Tried on 11 hymns so far; 8 match the book. Known gaps:
+Every hymn is read: words are set between the staves for 694. The rest
+are hymns whose page could not be found in the book, or whose staves could
+not be made out; they keep the verses below the music in the app.
 
-- A chorus that starts part way through a line of music (441).
-- Some syllables a note early after a dotted rhythm (13), or a bar early
-  in a long line (78).
-- Verses the book prints below the music, not between the staves, are left
-  out for now.
+A verse the reading missed takes its places from the verse read best,
+syllable by syllable, since the verses share the music. A word one verse
+leaves whole is split the way another verse prints it ("a-bove"), and a
+verse still a syllable short has its one-letter openings split ("a-way").
+
+The placing is by machine and not every hymn has been checked. Comparing
+samples with the book, most match it word for word; the faults seen are a
+syllable a note out in one verse, and the odd tune whose bars differ from
+the book's (434, whose file is in 8/4). `report.json` gives, for each hymn,
+how closely the words fit the bars the book prints (`same bar`), which is
+the place to start checking. Hymns checked by eye are marked
+`"words": true` in `overrides.json`; one whose words are wrong can keep its
+music without them, `"words": false`, and shows the verses below instead.
+Known faults: a chorus that starts part way through a line of music (441),
+some syllables a note early after a dotted rhythm (13), a bar early in a
+long line (78); all three are set to `"words": false`.
 
 ## Putting the music in the app
 
@@ -98,12 +111,27 @@ Tried on 11 hymns so far; 8 match the book. Known gaps:
 .venv/bin/python tools/notation/export.py
 ```
 
-Draws each score as `notes/<number>.svg`, sized for a phone, and writes
-`notes/notes.json`: which hymns have music, and which carry their words.
-Only hymns that converted cleanly and are not marked for checking go in;
-checking one, and noting it in `overrides.json`, adds it at the next
-export. A hymn whose words are wrong can keep its music without them:
-`"words": false` in `overrides.json`.
+Draws each score as `notes/<number>.svg`, sized for a phone, with the
+hymnal's heading over it: number and title, the scripture, who wrote the
+words on the left, the tune, meter and composer on the right, and the
+tempo over the first bar. It writes `notes/notes.json` too: which hymns
+have music, which carry their words, and for each its writers and tempo,
+which the app lists under the hymn's title.
+
+## Who wrote each hymn
+
+```
+.venv/bin/python tools/notation/credits.py "/path/to/Trinity Hymnal.pdf"
+.venv/bin/python tools/notation/credits.py --fix
+```
+
+Reads the credit lines above each hymn's music into `hymn-credits.json`:
+names, dates and sources, which are facts, not the book's typesetting. The
+reading confuses some letters and digits, so `credits.py` puts right the
+names it misreads (`MISREAD`) and holds lines re-read by eye from the book
+(`BY_EYE`). `--fix` applies those to the last reading again, with no scans,
+after a correction is added. Years have been checked where the reading
+showed doubt; a digit misread as another plausible digit would not show.
 
 ## Checking against the book
 
@@ -141,7 +169,9 @@ midi2score.py     the converter, for one tune
 build.py          every tune, with the report
 bookfacts.py      reads where each hymn's first barline falls from the book
 lyrics.py         reads the words of each verse from the book
-export.py         draws the checked scores into notes/ for the app
+credits.py        reads who wrote the words and music from the book
+export.py         draws the scores into notes/ for the app
+hymn-credits.json what credits.py read, corrected
 book-facts.json   what bookfacts.py read
 review.py         the page for checking against the book
 render.py         a quick SVG of one score, for looking at

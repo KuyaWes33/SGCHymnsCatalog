@@ -1281,6 +1281,30 @@ function renderSaved(){
 }
 
 /* ---------- hymn view ---------- */
+/* The details beside a hymn: its tune, scripture, who wrote the words and
+   the music, and how fast it goes. The writers and speed come with the
+   sheet music's list, so they fill in when that arrives. */
+function showMeta(h){
+  var meta = "";
+  var about = (CONFIG.scans.about || {})[h.n] || {};
+  var lines = function(list){ return list.map(escapeHtml).join("<br>"); };
+  if (h.tune){
+    meta += "<dt>Tune</dt><dd><span class=\"tune\">" + escapeHtml(h.tune) + "</span>" +
+            (h.meter ? " <span style=\"color:var(--ink-3)\">· " + escapeHtml(h.meter) + "</span>" : "") +
+            "</dd>";
+  } else if (h.meter){
+    meta += "<dt>Meter</dt><dd>" + escapeHtml(h.meter) + "</dd>";
+  }
+  if (h.src) meta += "<dt>Scripture</dt><dd>" + escapeHtml(h.src) + "</dd>";
+  if (about.words) meta += "<dt>Words</dt><dd>" + lines(about.words) + "</dd>";
+  if (about.music) meta += "<dt>Music</dt><dd>" + lines(about.music) + "</dd>";
+  if (about.bpm){
+    var beat = { half: "half notes", eighth: "eighth notes" }[about.beat] || "quarter notes";
+    meta += "<dt>Tempo</dt><dd>" + about.bpm + " beats a minute <span style=\"color:var(--ink-3)\">· counting " + beat + "</span></dd>";
+  }
+  $("hMeta").innerHTML = meta;
+}
+
 function openHymn(n){
   var h = BY_NUM[n];
   if (!h) return;
@@ -1292,16 +1316,7 @@ function openHymn(n){
   $("hTitle").textContent = h.t;
   setupScan(h);
 
-  var meta = "";
-  if (h.tune){
-    meta += "<dt>Tune</dt><dd><span class=\"tune\">" + escapeHtml(h.tune) + "</span>" +
-            (h.meter ? " <span style=\"color:var(--ink-3)\">· " + escapeHtml(h.meter) + "</span>" : "") +
-            "</dd>";
-  } else if (h.meter){
-    meta += "<dt>Meter</dt><dd>" + escapeHtml(h.meter) + "</dd>";
-  }
-  if (h.src) meta += "<dt>Scripture</dt><dd>" + escapeHtml(h.src) + "</dd>";
-  $("hMeta").innerHTML = meta;
+  showMeta(h);
   $("hNote").textContent = h.note || "";
   $("hNote").hidden = !h.note;
 
@@ -1882,7 +1897,11 @@ try {
       if (!got || !Array.isArray(got.have)) return;
       CONFIG.scans.have = got.have;
       CONFIG.scans.words = Array.isArray(got.words) ? got.words : [];
-      if (state.hymn && BY_NUM[state.hymn]) $("notesBtn").hidden = !scanUrls(state.hymn);
+      CONFIG.scans.about = got.about || {};
+      if (state.hymn && BY_NUM[state.hymn]){
+        $("notesBtn").hidden = !scanUrls(state.hymn);
+        showMeta(BY_NUM[state.hymn]);
+      }
     })
     .catch(function(){ /* no list yet, or offline before it was kept */ });
 } catch (e) {}

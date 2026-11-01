@@ -1,5 +1,16 @@
 [
  {
+  "version": "v7",
+  "date": "2026-11-01",
+  "notes": [
+   "Every hymn now has its sheet music. Tap Show notes on any hymn.",
+   "The words sit between the staves as in the hymnal, for 694 hymns. The rest show the verses below the music.",
+   "Each hymn's music has a heading like the hymnal's, with who wrote the words and the music.",
+   "Under each hymn's title: who wrote the words and the music, and the tempo in beats a minute.",
+   "Words are placed by computer from the printed hymnal. If a syllable sits under the wrong note, tell us the hymn number."
+  ]
+ },
+ {
   "version": "v6",
   "date": "2026-10-30",
   "notes": [

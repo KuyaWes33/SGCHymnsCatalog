@@ -300,7 +300,12 @@ def main(pdf, numbers):
     text = app_text()
     for n in numbers:
         h = text.get(n)
-        got = read(pdf, n, h['v'] if h else [], h.get('refrain') if h else None)
+        try:
+            got = read(pdf, n, h['v'] if h else [], h.get('refrain') if h else None)
+        except Exception as e:
+            # One page the reading cannot make sense of skips that hymn only.
+            print(n, 'could not be read:', type(e).__name__, str(e)[:80])
+            continue
         json.dump(got, open(os.path.join(LYRICS, f'{n:03d}.json'), 'w'), indent=1)
         print(n, len(got['systems']), 'lines of music,', len(got['verses']), 'verses between the staves',
               '+ chorus' if got['refrain'] else '')

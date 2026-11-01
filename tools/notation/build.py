@@ -20,6 +20,29 @@ TUNES = os.path.join(ROOT, 'tunes')
 OUT = os.path.join(ROOT, 'build', 'notation')
 
 
+_details = None
+
+
+def details(key):
+    """Title and credits for a score's own header, for anyone who opens the
+    MusicXML in a music program."""
+    global _details
+    if _details is None:
+        from lyrics import app_text
+        try:
+            cr = json.load(open(os.path.join(HERE, 'hymn-credits.json')))
+        except FileNotFoundError:
+            cr = {}
+        _details = (app_text(), cr)
+    hymns, cr = _details
+    if not key.isdigit() or int(key) not in hymns:
+        return None
+    h, c = hymns[int(key)], cr.get(key, {})
+    sub = ' '.join(x for x in (h.get('tune', '').upper(), h.get('meter', '')) if x)
+    return {'title': f"{key}. {h.get('t', '')}", 'subtitle': sub or None,
+            'words': '; '.join(c.get('words', [])) or None, 'music': '; '.join(c.get('music', [])) or None}
+
+
 def one(name):
     n = name[4:-4]                      # Th1_014.mid -> 014
     key = n.lstrip('0')
@@ -34,8 +57,13 @@ def one(name):
         if os.path.exists(path) and over.get('words') is not False:
             words = json.load(open(path))
     try:
-        r = M.convert(os.path.join(TUNES, name), os.path.join(OUT, n + '.musicxml'), 'Hymn ' + n, over, book, words)
-        r['check'] = r['pickup_source'] in ('unsure', 'book, not tune') or r['mode'] == 'mixed meter'
+        r = M.convert(os.path.join(TUNES, name), os.path.join(OUT, n + '.musicxml'), 'Hymn ' + n, over, book, words,
+                      details(key.rstrip('fst')))
+        # The words fitting closely is the strongest check there is: it means
+        # every bar agrees with the book, not just the first.
+        w = r.get('words', {})
+        fits = w.get('checked') or w.get('close fit') or r['pickup_source'] == 'words'
+        r['check'] = not fits and (r['pickup_source'] in ('unsure', 'book, not tune') or r['mode'] == 'mixed meter')
         return n, r
     except Exception as e:
         return n, {'error': f'{type(e).__name__}: {e}', 'where': traceback.format_exc().splitlines()[-3].strip()}

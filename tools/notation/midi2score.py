@@ -16,11 +16,11 @@ put right by hand in overrides.json.
 
     python midi2score.py tunes/Th1_014.mid out.musicxml
 """
-import json, os, sys
+import json, os, re, sys
 from collections import defaultdict, Counter
 import mido
 from music21 import (stream, note, meter, key, clef, layout, metadata,
-                     expressions, tie, pitch as m21pitch)
+                     expressions, tie, tempo, duration, pitch as m21pitch)
 
 Q = 240            # ticks per quarter note, after scaling
 GRID = 60          # the finest note kept: a sixteenth
@@ -70,6 +70,8 @@ def load(path):
                 meta.append((round(tick * k), 'time', (x.numerator, x.denominator)))
             elif x.type == 'key_signature':
                 meta.append((round(tick * k), 'key', x.key))
+            elif x.type == 'set_tempo':
+                meta.append((round(tick * k), 'tempo', x.tempo))
     return notes, meta
 
 
@@ -410,21 +412,33 @@ def book_bars(lyrics):
     of pieces (line, left, right) in pixels: one piece, or two when the bar
     is split across a line break."""
     out = []
+    # The book's last line ends with the Amen: a double bar, then a bar or
+    # two. The verse placed here stops before it, so those bars are not its.
+    last = len(lyrics['systems']) - 1
     for si, s in enumerate(lyrics['systems']):
         left = s['start'] - 6
         # The line's opening stroke, before the first syllable, is no barline;
-        # a double bar counts once.
-        xs = []
+        # a double bar counts once, and is remembered.
+        xs, doubles = [], []
         for x in s['bars']:
             if x <= left:
                 continue
             if xs and x - xs[-1] < 15:
                 xs[-1] = x
+                doubles.append(len(xs) - 1)
             else:
                 xs.append(x)
+        # The hymn's closing barline is a double too; the Amen's is the last
+        # one before it.
+        inner = [d for d in doubles if d < len(xs) - 1]
+        if si == last and inner and len(xs) - 1 - inner[-1] <= 2:
+            xs = xs[:inner[-1] + 1]
+            amen_cut = True
+        else:
+            amen_cut = False
         for x in xs:
             out.append([(si, left, x)]); left = x
-        if s['width'] - left > 40:
+        if s['width'] - left > 40 and not amen_cut:
             out.append([(si, left, s['width'])])
     return out
 
@@ -448,8 +462,10 @@ def fit_bars(book, count):
             if a[-1][0] != b[0][0] and width(a) < 0.8 * typical and width(b) < 0.8 * typical:
                 book[i:i + 2] = [a + b]
             i += 1
-    while len(book) < count:
+    while book and len(book) < count:
         i = max(range(len(book)), key=lambda i: width(book[i]) if len(book[i]) == 1 else 0)
+        if len(book[i]) != 1:
+            break
         (si, a, b), = book[i]
         book[i:i + 1] = [[(si, a, (a + b) / 2)], [(si, (a + b) / 2, b)]]
     while len(book) > count:
@@ -463,12 +479,72 @@ def fit_bars(book, count):
 
 
 PAD = 0.06          # a bar's first note sits a little past its barline
+WORDS_AGREE = 0.87  # share of syllables in the same bar as the book, at which
+                    # the words settle the bars and are shown between staves
+
+
+def share_splits(lyrics):
+    """Split a word one verse left whole the way another verse split it.
+    The print shows every syllable, but a word the reading missed comes from
+    the app's text, where "above" may be whole that another verse prints as
+    "a-bove"; whole, it takes one note where it needs two."""
+    lines = list(lyrics['verses']) + ([lyrics['refrain']] if lyrics.get('refrain') else [])
+    key = lambda text: re.sub(r"[^a-z']", '', text.lower())
+    known = {}
+    for syl in lines:
+        word = []
+        for s in syl:
+            word.append(s)
+            if not s['hyphen']:
+                if len(word) > 1:
+                    known.setdefault(key(''.join(w['text'] for w in word)), [key(w['text']) for w in word])
+                word = []
+    for syl in lines:
+        out, i = [], 0
+        while i < len(syl):
+            s = syl[i]
+            whole = not s['hyphen'] and not (out and out[-1]['hyphen'])
+            parts = known.get(key(s['text'])) if whole else None
+            if parts and ''.join(parts) == key(s['text']):
+                text, at = s['text'], 0
+                # Keep the word's own letters and punctuation, cut where the
+                # other verse cut it.
+                letters = [k for k, ch in enumerate(text) if re.match(r"[A-Za-z']", ch)]
+                for n, part in enumerate(parts):
+                    end = letters[at + len(part) - 1] + 1 if n < len(parts) - 1 else len(text)
+                    start = 0 if n == 0 else letters[at]
+                    out.append(dict(s, text=text[start:end], hyphen=n < len(parts) - 1))
+                    at += len(part)
+            else:
+                out.append(s)
+            i += 1
+        syl[:] = out
+    # A verse still short of the others is most often missing a split the
+    # dictionary leaves alone, a single letter at the start: "a-way",
+    # "e-ven". Split those, but only where they account for exactly the
+    # syllables missing, so a guess never moves words that were right.
+    lead = re.compile(r"^[aeiou](?=[b-df-hj-np-tv-z][aeiouy])", re.I)
+    want = max((len(v) for v in lyrics['verses']), default=0)
+    for syl in lyrics['verses']:
+        short = want - len(syl)
+        if short <= 0:
+            continue
+        # The first syllable of a word only: "eter-nal" is "e-ter-nal".
+        cand = [i for i, s in enumerate(syl) if s['x'] is None and not (i and syl[i - 1]['hyphen'])
+                and lead.match(key(s['text']))]
+        if len(cand) != short:
+            continue
+        for i in reversed(cand):
+            s = syl[i]
+            at = next(k for k, ch in enumerate(s['text']) if ch.isalpha()) + 1
+            syl[i:i + 1] = [dict(s, text=s['text'][:at], hyphen=True), dict(s, text=s['text'][at:])]
 
 
 def place_words(parts, bars, lyrics, beat, report):
     """Which soprano note each syllable of each verse goes under. Returns
     {id(note): [(verse, text, syllabic)]}."""
     mel = [n for n in melody(parts) if n[0] < bars[-1][0] + bars[-1][1]]
+    share_splits(lyrics)
     book = fit_bars(book_bars(lyrics), len(bars))
     report['words'] = {'bars': 'matched' if len(book) == len(bars) else f'{len(book)} in the book, {len(bars)} here'}
     placed = {}
@@ -494,14 +570,29 @@ def place_words(parts, bars, lyrics, beat, report):
         return bars[g][0] + f * bars[g][1]
 
     unmatched = 0
+    misses, read, total = [], 0, 0
+    same_bar = []
 
-    def align(syl, notes):
+    def bar_at(t):
+        return next((g for g, b in enumerate(bars) if b[0] <= t < b[0] + b[1]), len(bars) - 1)
+
+    def align(syl, notes, template=None):
         """Each syllable to a note, in order; notes passed over are a
-        syllable held across several, so cost a little, not much."""
-        nonlocal unmatched
+        syllable held across several, so cost a little, not much.
+        `template` is where another verse's syllables went, for those the
+        print did not show: verses share the music, so the same syllable of
+        each is most often under the same note."""
+        nonlocal unmatched, read, total
         if not syl or not notes:
             return []
         t = [when(s) for s in syl]
+        printed = [x is not None for x in t]
+        read += sum(printed); total += len(t)
+        if template:
+            for i in range(len(t)):
+                if t[i] is None:
+                    t[i] = template[min(len(template) - 1, round(i * (len(template) - 1) / max(1, len(t) - 1)))
+                                    if len(template) != len(t) else i]
         # A syllable the print did not show sits between its neighbours.
         known = [i for i, x in enumerate(t) if x is not None]
         if not known:
@@ -539,6 +630,12 @@ def place_words(parts, bars, lyrics, beat, report):
         for i in range(S - 1, -1, -1):
             chosen[i] = j
             j = back[i][j]
+        # How far, in beats, each syllable read from the print sits from the
+        # note it went to: small when the bars agree with the book.
+        misses.extend(abs(t[i] - notes[chosen[i]][0]) / beat for i in range(S) if printed[i])
+        # Whether each syllable read from the print is in the same bar here
+        # as in the book: the plainest sign that bars and words agree.
+        same_bar.extend(bar_at(t[i]) == bar_at(notes[chosen[i]][0]) for i in range(S) if printed[i])
         return list(zip(syl, (notes[j] for j in chosen)))
 
     def label(pairs, verse):
@@ -555,14 +652,25 @@ def place_words(parts, bars, lyrics, beat, report):
         if g is not None and g < len(bars):
             chorus_at = bars[g][0]
     verse_notes = [n for n in mel if chorus_at is None or n[0] < chorus_at]
-    for vi, syl in enumerate(lyrics['verses']):
-        label(align(syl, verse_notes), vi + 1)
+    # The verse read most fully from the print goes first, and shows the
+    # others where the syllables the print did not give them go.
+    shown = lambda syl: sum(s['x'] is not None for s in syl) / max(1, len(syl))
+    order = sorted(range(len(lyrics['verses'])), key=lambda vi: -shown(lyrics['verses'][vi]))
+    template = None
+    for vi in order:
+        pairs = align(lyrics['verses'][vi], verse_notes, template)
+        if template is None and pairs and shown(lyrics['verses'][vi]) >= 0.5:
+            template = [n[0] for _, n in pairs]
+        label(pairs, vi + 1)
     if chorus_at is not None:
         label(align(lyrics['refrain'], [n for n in mel if n[0] >= chorus_at]), 1)
         report['words']['chorus'] = True
     report['words']['verses'] = len(lyrics['verses'])
     if unmatched:
         report['words']['left over'] = unmatched
+    report['words']['miss'] = round(sum(misses) / len(misses), 3) if misses else None
+    report['words']['read'] = round(read / total, 2) if total else 0
+    report['words']['same bar'] = round(sum(same_bar) / len(same_bar), 3) if same_bar else None
     return placed
 
 
@@ -629,9 +737,29 @@ def accidentals(part, k):
             state[slot] = p.alter
 
 
-def build(parts, bars, meta, title, words=None):
+def beat_tempo(meta, den):
+    """The tune's speed as the hymn counts it: beats a minute, the beat
+    being the note the time signature counts in, half notes in 4/2."""
+    us = next((v for _, kind, v in meta if kind == 'tempo'), None)
+    if not us:
+        return None
+    return round(60e6 / us * den / 4)
+
+
+def build(parts, bars, meta, title, words=None, details=None):
     sc = stream.Score()
-    sc.metadata = metadata.Metadata(title=title)
+    details = details or {}
+    md = metadata.Metadata()
+    # As the hymnal heads a hymn: its title, the tune and its meter, who
+    # wrote the words on the left and the music on the right.
+    md.title = details.get('title') or title
+    if details.get('subtitle'):
+        md.movementName = details['subtitle']
+    if details.get('words'):
+        md.lyricist = details['words']
+    if details.get('music'):
+        md.composer = details['music']
+    sc.metadata = md
     ks = next((v for _, kind, v in meta if kind == 'key'), None)
     k = make_key(ks)
     has_pickup = len(bars) > 1 and bars[0][1] < bars[1][1]
@@ -653,6 +781,11 @@ def build(parts, bars, meta, title, words=None):
             if ts != last_ts:
                 m.insert(0, meter.TimeSignature(f'{ts[0]}/{ts[1]}'))
                 last_ts = ts
+            if bi == 0 and st == 0:
+                bpm = beat_tempo(meta, ts[1])
+                if bpm:
+                    mark = tempo.MetronomeMark(number=bpm, referent=duration.Duration(4 / ts[1]))
+                    m.insert(0, mark)
             if bi == 0 and has_pickup:
                 m.paddingLeft = (bars[1][1] - blen) / Q
             elif short:
@@ -682,7 +815,7 @@ def build(parts, bars, meta, title, words=None):
                         # The words sit under the soprano, so between the
                         # staves, as printed.
                         if first_piece and words and id(item) in words:
-                            for verse, text, syllabic in words[id(item)]:
+                            for verse, text, syllabic in sorted(words[id(item)]):
                                 n.lyrics.append(note.Lyric(text=text, number=verse, syllabic=syllabic))
                         # One fermata a staff, as printed: over the treble's
                         # upper voice, under the bass's lower one.
@@ -737,19 +870,74 @@ def end_at_barlines(parts, bars):
                 n[1] = min(n[1], stop - n[0])
 
 
-def convert(path, out, title, override=None, book=None, lyrics=None):
+def fit(path, override, book, lyrics):
+    """How well the words sit on the notes with these bars: the mean miss,
+    in beats, and the share of syllables read from the print."""
+    report = {'fermatas': 0, 'pickup': 0, 'pickup_source': None, 'mode': None, 'amen': False}
+    notes, meta = load(path)
+    v1, _, _ = verse_one(notes)
+    where, breaths = quantize(v1)
+    parts = voices(v1, where)
+    bars, (L, num, den) = plan_bars(parts, meta, breaths, report, override, book)
+    end_at_barlines(parts, bars)
+    bars = [b for b in bars if b[0] < song_end(parts)]
+    place_words(parts, bars, lyrics, 4 * Q // den, report)
+    w = report['words']
+    # The share of syllables in the same bar as in the book, higher better;
+    # the mean miss breaks ties.
+    score = None if w.get('same bar') is None else (1 - w['same bar']) + (w.get('miss') or 0) / 100
+    return score, report, (L, 4 * Q // den)
+
+
+def convert(path, out, title, override=None, book=None, lyrics=None, details=None):
     """Write the score for one tune and return a report on how it went."""
-    override = override or {}
+    override = dict(override or {})
+    # Where the words were read, they settle the bars: try each pickup and
+    # keep the one that puts every printed syllable nearest its note. A wrong
+    # pickup throws the whole verse off its notes, not just the first bar.
+    chosen = None
+    if lyrics and override.get('pickup') is None and lyrics.get('verses'):
+        miss, rep, (L, beat) = fit(path, override, book, lyrics)
+        if rep['mode'] == 'regular' and miss is not None:
+            tries = {}
+            for k in range(0, L, beat):
+                m, r, _ = fit(path, dict(override, pickup=k / beat), book, lyrics)
+                if m is not None:
+                    tries[k / beat] = m
+            if tries:
+                best = min(tries, key=tries.get)
+                others = sorted(v for k, v in tries.items() if k != best)
+                runner = others[0] if others else None
+                # Only a close fit, clearly the best, settles it; a poor fit
+                # means the words were misread, and says nothing of the bars.
+                if 1 - tries[best] >= WORDS_AGREE and (runner is None or runner - tries[best] >= 0.05):
+                    chosen = (best, tries[best], runner)
+                    override['pickup'] = best
     report = {'fermatas': 0, 'pickup': 0, 'pickup_source': None, 'mode': None, 'amen': False}
     notes, meta = load(path)
     v1, amen, last = verse_one(notes)
     where, breaths = quantize(v1)
     parts = voices(v1, where)
     bars, (L, num, den) = plan_bars(parts, meta, breaths, report, override, book)
+    if chosen is not None:
+        best, m, runner = chosen
+        report['pickup_source'] = 'words'
+        report['pickup_fit'] = {'same bar': round(1 - m, 3), 'next best': round(1 - runner, 3) if runner is not None else None}
     end_at_barlines(parts, bars)
     bars = [b for b in bars if b[0] < song_end(parts)]
     verse_end = bars[-1][0] + bars[-1][1]
-    words = place_words(parts, bars, lyrics, 4 * Q // den, report) if lyrics else None
+    words = place_words(parts, bars, lyrics, 4 * Q // den, report) if lyrics and lyrics.get('verses') else None
+    if words is not None:
+        w = report['words']
+        # Words go between the staves wherever they were read, unless a hymn
+        # is marked otherwise. Those checked by eye are marked so; for the
+        # rest these measures say how closely the words fit, for review.
+        w['shown'] = override.get('words') is not False
+        w['checked'] = override.get('words') is True
+        w['close fit'] = bool(w.get('same bar') is not None and w['same bar'] >= WORDS_AGREE
+                               and w.get('read', 0) >= 0.7 and w.get('left over', 0) <= 2 and w.get('bars') == 'matched')
+        if not w['shown']:
+            words = None
 
     if amen:
         # The Amen is played slowly, each chord held for a bar or more, so its
@@ -785,7 +973,9 @@ def convert(path, out, title, override=None, book=None, lyrics=None):
 
     if override.get('notes'):
         report['note'] = override['notes']
-    sc = build(parts, bars, meta, title, words)
+    report['bpm'] = beat_tempo(meta, den)
+    report['beat'] = {2: 'half', 8: 'eighth'}.get(den, 'quarter')
+    sc = build(parts, bars, meta, title, words, details)
     sc.write('musicxml', fp=out)
     report['bars'] = len(bars)
     return report
