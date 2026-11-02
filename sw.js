@@ -7,7 +7,7 @@
  * When you change index.html, bump VERSION. Phones pick up the new version
  * the next time they are opened with a connection.
  */
-const VERSION = "v7";
+const VERSION = "v8";
 const SHELL = `hymnal-shell-${VERSION}`;
 const TUNES = "hymnal-tunes";
 
@@ -24,6 +24,7 @@ const SHELL_FILES = [
   "extra-hymns.json",
   "changes.json",
   "notes/notes.json",
+  "hymn-history.json",
 ];
 
 self.addEventListener("install", (event) => {
@@ -81,11 +82,11 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Added hymns and the list of changes: network first, so a new hymn or a
+  // Added hymns, the list of changes and the hymn histories: network first, so a new hymn or a
   // new note shows up as soon as it is uploaded, with the cached copy kept
   // for when there is no signal.
   if (url.pathname.endsWith("extra-hymns.json") || url.pathname.endsWith("changes.json") ||
-      url.pathname.endsWith("notes/notes.json")) {
+      url.pathname.endsWith("notes/notes.json") || url.pathname.endsWith("hymn-history.json")) {
     event.respondWith(
       fetch(req)
         .then((res) => {

@@ -1,5 +1,13 @@
 [
  {
+  "version": "v8",
+  "date": "2026-11-01",
+  "notes": [
+   "About this hymn: tap it under a hymn's title for a short history of the words and the tune, with where it comes from.",
+   "The first 50 hymns, the most sung, have one so far. More will follow."
+  ]
+ },
+ {
   "version": "v7",
   "date": "2026-11-01",
   "notes": [

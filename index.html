@@ -322,6 +322,15 @@ img.hero-logo{border-radius:50%;box-shadow:0 0 0 4px var(--surface), 0 0 0 5px v
 }
 .hymn-meta dd{margin:0;color:var(--ink-2)}
 .tune{font-variant:small-caps;letter-spacing:.06em;color:var(--mark);font-weight:600;font-size:15px}
+.hymn-about{margin-top:12px;font-size:14px;line-height:1.55;color:var(--ink-2)}
+.hymn-about summary{
+  cursor:pointer;color:var(--mark);
+  font-size:11px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;
+  padding:4px 0;
+}
+.hymn-about p{margin:6px 0 0}
+.hymn-about .about-src{font-size:12px;color:var(--ink-3)}
+.hymn-about .about-src a{color:inherit;overflow-wrap:anywhere}
 .sing-note{
   margin:12px 0 0;padding-left:11px;
   border-left:3px solid var(--mark);
@@ -740,6 +749,11 @@ img.hero-logo{border-radius:50%;box-shadow:0 0 0 4px var(--surface), 0 0 0 5px v
         <div class="hymn-num" id="hNum">Hymn 000</div>
         <h2 class="hymn-title" id="hTitle">Title</h2>
         <dl class="hymn-meta" id="hMeta"></dl>
+        <details class="hymn-about" id="hAbout" hidden>
+          <summary>About this hymn</summary>
+          <p id="hAboutText"></p>
+          <p class="about-src" id="hAboutSrc"></p>
+        </details>
         <p class="sing-note" id="hNote" hidden></p>
       </div>
 
@@ -1303,6 +1317,24 @@ function showMeta(h){
     meta += "<dt>Tempo</dt><dd>" + about.bpm + " beats a minute <span style=\"color:var(--ink-3)\">· counting " + beat + "</span></dd>";
   }
   $("hMeta").innerHTML = meta;
+  showHistory(h);
+}
+
+/* A short history of the hymn, from hymn-history.json, with where it was
+   read. It fills in when that file arrives, and stays hidden for hymns
+   not written up yet. Open or closed is remembered from hymn to hymn. */
+var HISTORY = {};
+function showHistory(h){
+  var e = HISTORY[h.n];
+  $("hAbout").hidden = !(e && e.text);
+  if (!e || !e.text) return;
+  $("hAboutText").textContent = e.text;
+  var src = (e.sources || []).filter(function(u){ return /^https:\/\//.test(u); });
+  $("hAboutSrc").innerHTML = src.length ? "Sources: " + src.map(function(u){
+    var label = u.replace(/^https:\/\/(www\.)?/, "").replace(/\/$/, "");
+    return "<a href=\"" + escapeHtml(u) + "\" target=\"_blank\" rel=\"noopener\">" + escapeHtml(label) + "</a>";
+  }).join(", ") : "";
+  $("hAbout").open = !!store.get("thc.about", false);
 }
 
 function openHymn(n){
@@ -1904,6 +1936,19 @@ try {
       }
     })
     .catch(function(){ /* no list yet, or offline before it was kept */ });
+} catch (e) {}
+
+/* The hymn histories, written up a batch at a time. */
+$("hAbout").addEventListener("toggle", function(){ store.set("thc.about", $("hAbout").open); });
+try {
+  fetch("hymn-history.json", { cache: "no-cache" })
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(got){
+      if (!got || typeof got !== "object") return;
+      HISTORY = got;
+      if (state.hymn && BY_NUM[state.hymn]) showHistory(BY_NUM[state.hymn]);
+    })
+    .catch(function(){ /* none yet, or offline before it was kept */ });
 } catch (e) {}
 
 try {
