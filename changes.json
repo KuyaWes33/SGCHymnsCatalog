@@ -1,5 +1,12 @@
 [
  {
+  "version": "v9",
+  "date": "2026-11-03",
+  "notes": [
+   "The app's logo now shows THC, for Trinity Hymnal Companion."
+  ]
+ },
+ {
   "version": "v8",
   "date": "2026-11-01",
   "notes": [
