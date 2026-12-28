@@ -82,11 +82,12 @@ rest show the verses below the music.
 comes from, who wrote the words and the music, and its tempo in beats a
 minute, the same speed the tune plays at.
 
-**Present.** Puts the words on the whole screen, one stanza to a slide, for
-a projector or a shared screen. The button is at the top right of a hymn
+**Present.** Puts the words on the whole screen, one stanza to a slide, for a
+projector or a shared screen. The button is at the top right of a hymn
 whenever the screen is wider than it is tall: a computer, or a phone or
-tablet turned sideways. A refrain has its own slide after each verse. The lettering is made
-as large as the screen allows, and the screen stays on.
+tablet turned sideways. The first slide is the hymn's number and title, and
+the first stanza follows. A refrain has its own slide after each verse. The
+lettering is made as large as the screen allows, and the screen stays on.
 
 | To | On a computer or clicker | On a touch screen |
 | --- | --- | --- |

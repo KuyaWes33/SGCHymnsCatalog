@@ -625,6 +625,14 @@ img.hero-logo{border-radius:50%;box-shadow:0 0 0 4px var(--surface), 0 0 0 5px v
 .slide-text span{display:block;white-space:nowrap}
 .slide.is-wrapped .slide-text span{white-space:normal;padding-left:1em;text-indent:-1em}
 .slide-refrain .slide-text{font-style:italic}
+.slide-title .slide-text{text-align:center;text-wrap:balance;line-height:1.2}
+.slide-title .slide-text span{white-space:normal}
+.slide-title .slide-text .slide-num{
+  margin-bottom:.6em;
+  font-size:.42em;letter-spacing:.14em;text-transform:uppercase;color:#5FD0D2;
+}
+/* The title slide already says what the foot would. */
+.present.is-title .present-title,.present.is-title .present-pos{opacity:0}
 .present-foot{
   flex:0 0 auto;
   display:flex;align-items:center;gap:12px;
@@ -1604,8 +1612,9 @@ $("wakeBtn").addEventListener("click", function(){
    Presentation.
 
    The words of the open hymn over the whole screen, one stanza to a slide,
-   for a projector or a shared screen. A refrain gets its own slide after
-   every verse, in the order it is sung.
+   for a projector or a shared screen. The hymn's number and title come
+   first, on a slide of their own. A refrain gets its own slide after every
+   verse, in the order it is sung.
 
    Forward: the right arrow, Page Down, Space, a swipe left, or a tap.
    Back:    the left arrow, Page Up, a swipe right, or a tap on the left
@@ -1634,6 +1643,9 @@ function openDeck(){
       lines.map(function(l){ return "<span>" + escapeHtml(l) + "</span>"; }).join("") + '</div></div>';
     deck.labels.push(label);
   }
+  html += '<div class="slide slide-title"><div class="slide-text">' +
+    '<span class="slide-num">Hymn ' + h.n + '</span><span>' + escapeHtml(h.t) + '</span></div></div>';
+  deck.labels.push("Title");
   h.v.forEach(function(lines, i){
     add(lines, "verse", "Verse " + (i+1) + " of " + h.v.length);
     if (h.refrain) add(h.refrain, "refrain", "Refrain");
@@ -1680,21 +1692,22 @@ function goSlide(i){
   deck.at = Math.max(0, Math.min(deck.count - 1, i));
   var slides = $("presentStage").children;
   for (var k = 0; k < slides.length; k++) slides[k].classList.toggle("is-current", k === deck.at);
+  $("present").classList.toggle("is-title", deck.at === 0);
   $("presentPos").textContent = deck.labels[deck.at];
   $("presentPrev").disabled = deck.at === 0;
   $("presentNext").disabled = deck.at === deck.count - 1;
 }
 
 /* The largest lettering that fits the screen. All the verses share one size,
-   so the words do not jump about from slide to slide; the refrain has its
-   own. Lines are kept whole as printed, unless that would make them too
+   so the words do not jump about from slide to slide; the title and the
+   refrain have their own. Lines are kept whole as printed, unless that would make them too
    small to read from a distance, when long ones are allowed to wrap. */
 function fitSlides(){
   if (!deck.open) return;
   var stage = $("presentStage"), W = stage.clientWidth, H = stage.clientHeight;
   var short = Math.min(W, H);
   if (!short) return;
-  ["verse", "refrain"].forEach(function(kind){
+  ["title", "verse", "refrain"].forEach(function(kind){
     var slides = [].slice.call(stage.querySelectorAll(".slide-" + kind));
     if (!slides.length) return;
     // Every refrain slide is the same, so one is enough to measure.
@@ -1718,6 +1731,8 @@ function fitSlides(){
       }
       return lo;
     }
+    // A title is one sentence, so it may break wherever it needs to.
+    if (kind === "title"){ setup(largest(H * 0.14, false), false); return; }
     var size = largest(H * 0.13, false), wrapped = false;
     if (size < short * 0.06){
       var bigger = largest(short * 0.075, true);

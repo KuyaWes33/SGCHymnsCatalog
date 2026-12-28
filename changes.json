@@ -1,5 +1,12 @@
 [
  {
+  "version": "v11",
+  "date": "2026-12-28",
+  "notes": [
+   "Presentation mode now opens with the hymn's number and title, then the first stanza."
+  ]
+ },
+ {
   "version": "v10",
   "date": "2026-12-28",
   "notes": [
