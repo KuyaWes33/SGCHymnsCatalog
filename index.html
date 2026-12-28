@@ -589,6 +589,62 @@ img.hero-logo{border-radius:50%;box-shadow:0 0 0 4px var(--surface), 0 0 0 5px v
   .nav button svg{width:18px;height:18px}
 }
 
+/* ---------- presentation ---------- */
+/* The button is offered only while the screen is wider than it is tall. */
+.hymn-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.tool-present{display:none}
+@media (orientation:landscape){ .tool-present{display:inline-flex} }
+
+/* One stanza at a time over the whole screen. Always light on dark, whatever
+   the theme, because that is what reads best from a projector. The lettering
+   size, --slide-size, is worked out for each hymn by fitSlides. */
+.present{
+  position:fixed;inset:0;z-index:50;
+  display:flex;flex-direction:column;
+  padding:max(3vmin, env(safe-area-inset-top, 0px)) max(4vmin, env(safe-area-inset-right, 0px))
+          max(2vmin, env(safe-area-inset-bottom, 0px)) max(4vmin, env(safe-area-inset-left, 0px));
+  background:#071314;color:#FFFFFF;
+  user-select:none;-webkit-user-select:none;
+  /* Sideways swipes turn the slide; pinching to zoom still works. */
+  touch-action:pinch-zoom;
+  outline:none;
+}
+.present.is-idle{cursor:none}
+.present-stage{position:relative;flex:1 1 auto;min-height:0}
+.slide{
+  position:absolute;inset:0;
+  display:flex;align-items:center;justify-content:center;
+  visibility:hidden;opacity:0;
+}
+.slide.is-current{visibility:visible;opacity:1;transition:opacity .2s ease}
+.slide-text{
+  max-width:100%;
+  font-family:var(--serif);font-size:var(--slide-size, 5vmin);
+  font-weight:600;line-height:1.32;
+}
+.slide-text span{display:block;white-space:nowrap}
+.slide.is-wrapped .slide-text span{white-space:normal;padding-left:1em;text-indent:-1em}
+.slide-refrain .slide-text{font-style:italic}
+.present-foot{
+  flex:0 0 auto;
+  display:flex;align-items:center;gap:12px;
+  min-height:48px;margin-top:1vmin;
+  font-size:max(13px, 2.2vmin);color:#A3C2C3;
+}
+.present-title{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.present-pos{flex:0 0 auto;font-weight:600;color:#5FD0D2;font-variant-numeric:tabular-nums}
+.present-btn{
+  flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+  width:48px;height:48px;padding:0;
+  border:1px solid #234344;border-radius:4px;background:#153031;color:#FFFFFF;cursor:pointer;
+  transition:opacity .25s ease;
+}
+.present-btn:hover{background:#234344}
+.present-btn:disabled{opacity:.35;cursor:default}
+.present-btn:focus-visible{outline-color:#2EC3C5}
+/* Out of the congregation's sight, and out of reach of a stray tap. */
+.present.is-idle .present-btn{opacity:0;pointer-events:none}
+
 @media (prefers-reduced-motion: reduce){
   *{animation:none !important;transition:none !important}
 }
@@ -738,12 +794,21 @@ img.hero-logo{border-radius:50%;box-shadow:0 0 0 4px var(--surface), 0 0 0 5px v
 
     <!-- ============ HYMN ============ -->
     <section class="screen" id="s-hymn" hidden>
-      <button class="btn btn-quiet" type="button" id="hymnBack" style="margin-bottom:12px;padding-left:0">
-        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
-          <polyline points="11,3 5,9 11,15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        Back
-      </button>
+      <div class="hymn-top">
+        <button class="btn btn-quiet" type="button" id="hymnBack" style="padding-left:0">
+          <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+            <polyline points="11,3 5,9 11,15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Back
+        </button>
+        <button class="tool tool-present" type="button" id="presentBtn">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <rect x="1.2" y="2" width="13.6" height="9" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M8 11v3M5 14.2h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          Present
+        </button>
+      </div>
 
       <div class="hymn-head">
         <div class="hymn-num" id="hNum">Hymn 000</div>
@@ -1003,6 +1068,23 @@ img.hero-logo{border-radius:50%;box-shadow:0 0 0 4px var(--surface), 0 0 0 5px v
       <button class="btn btn-quiet" type="button" id="updateLater"></button>
       <button class="btn btn-primary" type="button" id="updateGo" hidden>Refresh now</button>
     </div>
+  </div>
+</div>
+
+<div class="present" id="present" role="dialog" aria-modal="true" aria-label="Presentation" tabindex="-1" hidden>
+  <div class="present-stage" id="presentStage"></div>
+  <div class="present-foot">
+    <div class="present-title" id="presentTitle"></div>
+    <div class="present-pos" id="presentPos" role="status"></div>
+    <button class="present-btn" type="button" id="presentPrev" aria-label="Previous slide">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><polyline points="11,3 5,9 11,15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <button class="present-btn" type="button" id="presentNext" aria-label="Next slide">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><polyline points="7,3 13,9 7,15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <button class="present-btn" type="button" id="presentClose" aria-label="End presentation">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
   </div>
 </div>
 
@@ -1517,6 +1599,225 @@ $("wakeBtn").addEventListener("click", function(){
     toast("Could not keep the screen on");
   });
 });
+
+/* ----------------------------------------------------------
+   Presentation.
+
+   The words of the open hymn over the whole screen, one stanza to a slide,
+   for a projector or a shared screen. A refrain gets its own slide after
+   every verse, in the order it is sung.
+
+   Forward: the right arrow, Page Down, Space, a swipe left, or a tap.
+   Back:    the left arrow, Page Up, a swipe right, or a tap on the left
+            edge. Presentation clickers send Page Up and Page Down.
+   Out:     Escape, the close button, or leaving full screen.
+
+   iPhones do not let a web page go full screen. There the slides cover the
+   page instead, which in the installed app is the whole screen anyway.
+   ---------------------------------------------------------- */
+var deck = { open:false, at:0, count:0, labels:[], full:false, lock:null, idle:null, swiped:0 };
+
+function fullscreenElement(){ return document.fullscreenElement || document.webkitFullscreenElement || null; }
+function leaveFullscreen(){
+  var exit = document.exitFullscreen || document.webkitExitFullscreen;
+  if (!exit || !fullscreenElement()) return;
+  try { var p = exit.call(document); if (p && p.catch) p.catch(function(){}); } catch (e){}
+}
+
+function openDeck(){
+  var h = BY_NUM[state.hymn];
+  if (!h || deck.open) return;
+  var html = "";
+  deck.labels = [];
+  function add(lines, kind, label){
+    html += '<div class="slide slide-' + kind + '"><div class="slide-text">' +
+      lines.map(function(l){ return "<span>" + escapeHtml(l) + "</span>"; }).join("") + '</div></div>';
+    deck.labels.push(label);
+  }
+  h.v.forEach(function(lines, i){
+    add(lines, "verse", "Verse " + (i+1) + " of " + h.v.length);
+    if (h.refrain) add(h.refrain, "refrain", "Refrain");
+  });
+  $("presentStage").innerHTML = html;
+  $("presentTitle").textContent = "Hymn " + h.n + " · " + h.t;
+  deck.count = deck.labels.length;
+  deck.open = true;
+  deck.full = false;
+
+  var box = $("present");
+  box.hidden = false;
+  document.querySelector(".app").inert = true;
+  box.focus();
+  goSlide(0);
+  fitSlides();
+  wakeControls();
+  holdScreen();
+
+  // Must be asked for inside the tap. Refused or missing, the slides still
+  // cover the page.
+  var ask = box.requestFullscreen || box.webkitRequestFullscreen;
+  if (ask){
+    try {
+      var p = ask.call(box);
+      if (p && p.catch) p.catch(function(){});
+    } catch (e){}
+  }
+}
+
+function closeDeck(){
+  if (!deck.open) return;
+  deck.open = false;
+  clearTimeout(deck.idle);
+  leaveFullscreen();
+  if (deck.lock){ deck.lock.release().catch(function(){}); deck.lock = null; }
+  $("present").hidden = true;
+  $("presentStage").innerHTML = "";
+  document.querySelector(".app").inert = false;
+  $("presentBtn").focus();
+}
+
+function goSlide(i){
+  deck.at = Math.max(0, Math.min(deck.count - 1, i));
+  var slides = $("presentStage").children;
+  for (var k = 0; k < slides.length; k++) slides[k].classList.toggle("is-current", k === deck.at);
+  $("presentPos").textContent = deck.labels[deck.at];
+  $("presentPrev").disabled = deck.at === 0;
+  $("presentNext").disabled = deck.at === deck.count - 1;
+}
+
+/* The largest lettering that fits the screen. All the verses share one size,
+   so the words do not jump about from slide to slide; the refrain has its
+   own. Lines are kept whole as printed, unless that would make them too
+   small to read from a distance, when long ones are allowed to wrap. */
+function fitSlides(){
+  if (!deck.open) return;
+  var stage = $("presentStage"), W = stage.clientWidth, H = stage.clientHeight;
+  var short = Math.min(W, H);
+  if (!short) return;
+  ["verse", "refrain"].forEach(function(kind){
+    var slides = [].slice.call(stage.querySelectorAll(".slide-" + kind));
+    if (!slides.length) return;
+    // Every refrain slide is the same, so one is enough to measure.
+    var measured = kind === "refrain" ? slides.slice(0, 1) : slides;
+    function setup(size, wrapped){
+      slides.forEach(function(s){
+        s.classList.toggle("is-wrapped", wrapped);
+        s.style.setProperty("--slide-size", size + "px");
+      });
+    }
+    function largest(top, wrapped){
+      var lo = 8, hi = Math.max(8, Math.floor(top));
+      while (lo < hi){
+        var mid = Math.ceil((lo + hi) / 2);
+        setup(mid, wrapped);
+        var fits = measured.every(function(s){
+          var t = s.firstChild;
+          return t.scrollWidth <= W && t.offsetHeight <= H;
+        });
+        if (fits) lo = mid; else hi = mid - 1;
+      }
+      return lo;
+    }
+    var size = largest(H * 0.13, false), wrapped = false;
+    if (size < short * 0.06){
+      var bigger = largest(short * 0.075, true);
+      if (bigger > size){ size = bigger; wrapped = true; }
+    }
+    setup(size, wrapped);
+  });
+}
+
+/* The buttons show while the mouse moves or the screen is touched, then get
+   out of the way. */
+function wakeControls(){
+  $("present").classList.remove("is-idle");
+  clearTimeout(deck.idle);
+  deck.idle = setTimeout(function(){ $("present").classList.add("is-idle"); }, 3000);
+}
+
+/* Nobody is touching the screen while a verse is sung, so keep it lit. This
+   is apart from the Keep screen on button, which is left as it was. */
+function holdScreen(){
+  if (!("wakeLock" in navigator)) return;
+  navigator.wakeLock.request("screen").then(function(lock){
+    if (!deck.open || deck.lock){ lock.release().catch(function(){}); return; }
+    deck.lock = lock;
+    lock.addEventListener("release", function(){ if (deck.lock === lock) deck.lock = null; });
+  }).catch(function(){});
+}
+// The phone drops the hold when the app goes to the background.
+document.addEventListener("visibilitychange", function(){
+  if (deck.open && !deck.lock && document.visibilityState === "visible") holdScreen();
+});
+
+$("presentBtn").addEventListener("click", openDeck);
+$("presentClose").addEventListener("click", closeDeck);
+
+$("present").addEventListener("click", function(e){
+  if (!deck.open || Date.now() - deck.swiped < 400) return;
+  var b = e.target.closest("button");
+  if (b){
+    if (b.id === "presentPrev") goSlide(deck.at - 1);
+    if (b.id === "presentNext") goSlide(deck.at + 1);
+    // After a mouse click, give the keys back to the slides, so that Space
+    // moves on rather than pressing the same button again.
+    if (e.detail) $("present").focus();
+  } else {
+    goSlide(deck.at + (e.clientX < window.innerWidth * 0.3 ? -1 : 1));
+  }
+  // Woken only after the tap is dealt with, so a tap where a hidden button
+  // lies never presses it.
+  wakeControls();
+});
+$("present").addEventListener("pointermove", function(e){ if (e.pointerType === "mouse") wakeControls(); });
+$("present").addEventListener("focusin", function(e){ if (e.target !== $("present")) wakeControls(); });
+
+var swipeFrom = null;
+$("present").addEventListener("pointerdown", function(e){
+  // A second finger means a pinch, not a swipe.
+  swipeFrom = (e.pointerType !== "mouse" && e.isPrimary) ? { x: e.clientX, y: e.clientY } : null;
+});
+$("present").addEventListener("pointercancel", function(){ swipeFrom = null; });
+$("present").addEventListener("pointerup", function(e){
+  if (!swipeFrom) return;
+  var dx = e.clientX - swipeFrom.x, dy = e.clientY - swipeFrom.y;
+  swipeFrom = null;
+  if (Math.abs(dx) < 45 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+  deck.swiped = Date.now();
+  goSlide(deck.at + (dx < 0 ? 1 : -1));
+});
+
+document.addEventListener("keydown", function(e){
+  if (!deck.open || e.ctrlKey || e.metaKey || e.altKey) return;
+  var onButton = e.target.closest && e.target.closest(".present-btn");
+  if ((e.key === " " || e.key === "Enter") && onButton) return;
+  switch (e.key){
+    case "ArrowRight": case "ArrowDown": case "PageDown": case " ": case "Enter": goSlide(deck.at + 1); break;
+    case "ArrowLeft": case "ArrowUp": case "PageUp": case "Backspace": goSlide(deck.at - 1); break;
+    case "Home": goSlide(0); break;
+    case "End": goSlide(deck.count - 1); break;
+    case "Escape": closeDeck(); break;
+    default: return;
+  }
+  e.preventDefault();
+});
+
+["fullscreenchange", "webkitfullscreenchange"].forEach(function(name){
+  document.addEventListener(name, function(){
+    if (fullscreenElement()){
+      // Closed again before full screen had finished opening.
+      if (!deck.open) leaveFullscreen();
+      else deck.full = true;
+    } else if (deck.open){
+      if (deck.full) closeDeck();
+    } else if (document.activeElement === document.body){
+      // The page behind cannot take the focus until full screen has ended.
+      $("presentBtn").focus();
+    }
+  });
+});
+window.addEventListener("resize", fitSlides);
+if (document.fonts && document.fonts.addEventListener) document.fonts.addEventListener("loadingdone", fitSlides);
 
 /* ---------- recent ---------- */
 function updateRecent(){

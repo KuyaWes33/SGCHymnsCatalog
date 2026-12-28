@@ -1,5 +1,14 @@
 [
  {
+  "version": "v10",
+  "date": "2026-12-28",
+  "notes": [
+   "Presentation mode: open a hymn, turn the screen sideways and tap Present to show the words full screen, one stanza at a time.",
+   "Tap, swipe, or use the arrow keys or a clicker to move between stanzas. The refrain follows each verse.",
+   "The app now turns sideways with your phone. On Android this can take a few days to arrive."
+  ]
+ },
+ {
   "version": "v9",
   "date": "2026-11-03",
   "notes": [

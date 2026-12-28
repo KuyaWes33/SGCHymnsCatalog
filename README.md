@@ -82,6 +82,23 @@ rest show the verses below the music.
 comes from, who wrote the words and the music, and its tempo in beats a
 minute, the same speed the tune plays at.
 
+**Present.** Puts the words on the whole screen, one stanza to a slide, for
+a projector or a shared screen. The button is at the top right of a hymn
+whenever the screen is wider than it is tall: a computer, or a phone or
+tablet turned sideways. A refrain has its own slide after each verse. The lettering is made
+as large as the screen allows, and the screen stays on.
+
+| To | On a computer or clicker | On a touch screen |
+| --- | --- | --- |
+| Go forward | Right arrow, Page Down, Space, or click | Tap, or swipe left |
+| Go back | Left arrow, Page Up, or click the left edge | Tap the left edge, or swipe right |
+| Finish | Escape | Tap, then the cross at the bottom right |
+
+An iPhone does not let a web page hide Safari's own bars, so present from the
+installed app there, not from a Safari tab. On Android, a phone that already
+had the app may take a few days to start turning sideways, because Android
+refreshes installed apps on its own schedule; reinstalling does it at once.
+
 **Dark mode.** Follows the phone's own setting, for when the lights go down.
 
 ---
