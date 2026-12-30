@@ -7,7 +7,7 @@
  * When you change index.html, bump VERSION. Phones pick up the new version
  * the next time they are opened with a connection.
  */
-const VERSION = "v11";
+const VERSION = "v12";
 const SHELL = `hymnal-shell-${VERSION}`;
 const TUNES = "hymnal-tunes";
 

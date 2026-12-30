@@ -87,7 +87,9 @@ projector or a shared screen. The button is at the top right of a hymn
 whenever the screen is wider than it is tall: a computer, or a phone or
 tablet turned sideways. The first slide is the hymn's number and title, and
 the first stanza follows. A refrain has its own slide after each verse. The
-lettering is made as large as the screen allows, and the screen stays on.
+last slide is always the Amen, which appears only here and not on the hymn
+screen. The lettering is made as large as the screen allows, and the screen
+stays on.
 
 | To | On a computer or clicker | On a touch screen |
 | --- | --- | --- |

@@ -1,5 +1,12 @@
 [
  {
+  "version": "v12",
+  "date": "2026-12-30",
+  "notes": [
+   "Presentation mode now closes every hymn with an Amen on its own slide."
+  ]
+ },
+ {
   "version": "v11",
   "date": "2026-12-28",
   "notes": [
